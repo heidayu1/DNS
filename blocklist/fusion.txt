@@ -4,7 +4,7 @@
 ! Version: 1.0.0.0
 ! Homepage: https://github.com/heidayu1/DNS
 ! License: GPLv3
-! Last modified: 2026-12-01T13:35:07.379Z
+! Last modified: 2026-12-01T19:51:17.670Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -30128,7 +30128,6 @@
 ||analytics.7y9z.com^
 ||analytics.86growth.com^
 ||analytics-ru.86growth.com^
-||analytics.882.lol^
 ||analytics.888.pt^
 ||analytics.888casino.it^
 ||analytics.8yd.no^
@@ -35001,6 +35000,7 @@
 ||prod-metrics-nar-intouch-1-1514473959.us-east-1.elb.amazonaws.com^
 ||prod-snowplow-collector-lb-289388854.us-east-1.elb.amazonaws.com^
 ||prod-web-analytics-alb-1151914093.us-east-1.elb.amazonaws.com^
+||sentry-antitrack-lb-1457212079.us-east-1.elb.amazonaws.com^
 ||snowplow-collector-413494835.us-east-1.elb.amazonaws.com^
 ||snowplow-privado-stage-alb-453498469.us-east-1.elb.amazonaws.com^
 ||tagcontrol-collector-v2-prod-1517665634.us-east-1.elb.amazonaws.com^
@@ -36243,7 +36243,6 @@
 ||pixel.biano.hu^
 ||pixel.biano.nl^
 ||pixel.biano.ro^
-||load.vzq.biathlonworld.com^
 ||analytics.bibica.net^
 ||metrics.biddertmz.com^
 ||sgtm.bidfood.nl^
@@ -36824,7 +36823,6 @@
 ||v2-feed-ad.ap4r.com.w.cdngslb.com^
 ||analytics.emqx.com.w.cdngslb.com^
 ||matomo.meldingcloud.com.w.cdngslb.com^
-||app-posthog.bi-sage.site.w.cdngslb.com^
 ||livetech.shopee.co.id.c.cdnhwc7.com^
 ||livetech.shopee.ph.c.cdnhwc7.com^
 ||livetech.shopee.vn.c.cdnhwc7.com^
@@ -38436,7 +38434,6 @@
 ||collect-ca.moomoobull.com.eo.dnse2.com^
 ||collect-my.moomoobull.com.eo.dnse2.com^
 ||collect-sg.moomoobull.com.eo.dnse2.com^
-||app-posthog.bi-sage.site.eo.dnse5.com^
 ||analytics.dnsfest.com^
 ||freeotp.cn.pages.dnsoe4.com^
 ||nanazip.cn.pages.dnsoe4.com^
@@ -39850,6 +39847,7 @@
 ||analytics.app.getmaximo.ai^
 ||sentry-gcp.getprintbox.com^
 ||analytics.getpublii.com^
+||s.ads.getrtb.com^
 ||metrics-ib.getsbet.ro^
 ||analytics.getshira.com^
 ||analytics.getstream.io^
@@ -40029,7 +40027,6 @@
 ||gtm.gorendezvous.com^
 ||sentry.gosystem.io^
 ||api.analytics.gothamsports.com^
-||evs.analytics.gothamsports.com^
 ||analytics-v2.gotolstoy.com^
 ||analytics.gotowebinar.com^
 ||analytics.gotrip.ge^
@@ -41594,7 +41591,6 @@
 ||stats.iplayerhd.com^
 ||metrics.ipon.hu^
 ||metrics.iponcomp.hr^
-||analytic.ipos.vn^
 ||telemetry.ipshipyard.dev^
 ||p0.ipstatp.com^
 ||static-s.iqiyi.com^
@@ -45024,6 +45020,7 @@
 ||stats.panet.com^
 ||analytics.panoee.com^
 ||ads.paolinestore.it^
+||ah.yd01.paopaocloud.cyou^
 ||plausible.paperclip.xyz^
 ||telemetry.paperclip.ing^
 ||telemetry.paperlesspost.com^
@@ -45256,6 +45253,7 @@
 ||log.philkotse.com^
 ||ad.ws.pho.to^
 ||scdn.phoenix.edu^
+||log.phonelocatorinc.com^
 ||analytics.phonevibe.net^
 ||analytics.phorus.com^
 ||metrics.photoaffections.com^
@@ -51011,6 +51009,7 @@
 ||adtonus.com^
 ||adtrackone.eu^
 ||adtracks.com^
+||adtrak.org^
 ||adtrapper.com^
 ||adtruth.com^
 ||adtube.media^
@@ -51510,6 +51509,7 @@
 ||bossacademy.in^
 ||bostadslistan.se^
 ||bostadsportal.se^
+||boursanovatrade.com^
 ||boyfriendlive.com^
 ||braceripe.com^
 ||bradatualizaopj.com^
@@ -52056,6 +52056,7 @@
 ||dzloljaqszhbx.online^
 ||e-contenta.com^
 ||e810.cn^
+||eacsipact.cfd^
 ||eacvipact.cfd^
 ||eadexchange.com^
 ||eadtnjekitlfr.online^
@@ -52254,6 +52255,7 @@
 ||foiadhsltuock.site^
 ||followanalytics.com^
 ||foplingstikine.cfd^
+||forextradeacademy.net^
 ||forkcdn.com^
 ||forte-rendovaleapp.com^
 ||fortunalogistix.com^
@@ -52464,6 +52466,7 @@
 ||gripping-table.com^
 ||gripplesnapedolci.cyou^
 ||groglog.com^
+||grotesquestate.pro^
 ||grv.media^
 ||gsjj.app^
 ||gta-5-pc-download.com^
@@ -52747,7 +52750,6 @@
 ||iudfhjiortjhiurjtshjiortsjh0ipoerwjf.com^
 ||iwebtrack.com^
 ||iyiadam-industries.com^
-||iylmrcqrhbzhu.site^
 ||izavjtqqznucm.site^
 ||izhenvejbgnqc.online^
 ||izhpfrxnvucbn.online^
@@ -52839,6 +52841,7 @@
 ||koi7l1i9i91n5mipw3ei.cfd^
 ||koipara.jp^
 ||kompasads.com^
+||konradeneichenwald.org^
 ||kordelservers.xyz^
 ||kripatuwpap.shop^
 ||krkqqmpvemkui.website^
@@ -53299,6 +53302,7 @@
 ||novadw.com^
 ||novanet.vn^
 ||novaon.vn^
+||novariscapital-be.com^
 ||npcad.com^
 ||nsbaipqx.com^
 ||nsn-server.xyz^
@@ -53402,7 +53406,6 @@
 ||paltryheadline.com^
 ||pandaads.net^
 ||pangle.cn^
-||paopaocloud.cyou^
 ||papadustreaming.fr^
 ||papaiopappose.click^
 ||paradise-human.shop^
@@ -53956,6 +53959,7 @@
 ||spiumripre.store^
 ||spldcdn.net^
 ||spotad.co^
+||spruce.live^
 ||spylog.ru^
 ||squidanalytics.com^
 ||srmdata-us.com^
@@ -54296,7 +54300,6 @@
 ||tzhgsqtsenkek.site^
 ||u-track-au.com^
 ||u88.cn^
-||uadexchange.com^
 ||uaeapcmjbmzad.space^
 ||ubermedia.com^
 ||udjdiplicvpjn.space^
@@ -54680,6 +54683,7 @@
 ||ziipgrpkhbigq.space^
 ||zipatsunbochur.qpon^
 ||zippkkqlxvxws.site^
+||zippyalphabet.com^
 ||zipstat.dk^
 ||zipzirim.com^
 ||ziqqi.com^
