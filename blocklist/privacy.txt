@@ -4,11 +4,11 @@
 ! Version: 1.0.0.0
 ! Homepage: https://github.com/heidayu1/DNS
 ! License: GPLv3
-! Last modified: 2026-12-01T19:51:51.062Z
+! Last modified: 2026-12-02T21:08:17.635Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
-! Rules count: 50707
+! Rules count: 50671
 !
 ||download.gameanalytics.com^
 ||api.rudderstack.com^
@@ -36,7 +36,6 @@
 ||analytics.did.kr^
 ||sync.adsp.io^
 ||sync.gonet-ads.com^
-||lndrsapi.com^
 ||analytics.xxcontent.lol^
 ||snippet.affilimate.io^
 ||analytics.infraloods.nl^
@@ -102,6 +101,7 @@
 ||sdk-log.airbridge.io^
 ||data.armexdef.uk^
 ||video-intel.pixels.ai^
+||analytics.pixels.ai^
 ||video.pixels.ai^
 ||t.adclr.jp^
 ||stat.adtec.ru^
@@ -48318,6 +48318,7 @@
 ||analytics.clivemeindl.com^
 ||analytics.codealpha.io^
 ||analytics.coolsite.cc^
+||analytics.cowsandbytes.com^
 ||analytics.crayoncubby.com^
 ||analytics.cronon.net^
 ||analytics.crosslinedigital.com^
@@ -48799,7 +48800,6 @@
 ||umami-production-9945.up.railway.app^
 ||umami-red-zeta.vercel.app^
 ||umami-statistik-seven.vercel.app^
-||umamimy.vercel.app^
 ||visit.aiadcreatives.pro^
 ||visit.aiphotoeditor.site^
 ||visit.flexclip.online^
@@ -48808,6 +48808,7 @@
 ||visit.liveportrait.pro^
 ||visit.muapi.pro^
 ||visit.pixel-art.pro^
+||www.matomo.medmedia.at^
 ||www.qqcywzh.buzz^
 ||www.tongjivip.com^
 ||ip-info.ff.avast.com^
@@ -49176,6 +49177,7 @@
 ||visit.gmicloud.online^
 ||visit.lipsync.info^
 ||visit.youtubeintro.online^
+||www.pase-analytics.com^
 ||www.sbbanalytics.com^
 ||config.trackingplan.com^
 ||eu-tracks.trackingplan.com^
@@ -49363,7 +49365,6 @@ prd.api.bleacherreport.com^
 .prod.pr.analytics.console.aws.a2z.com
 ||trck.*.prod-na.turntable.sonic.advertising.amazon.dev^
 ||telemetry.insights.video.a2z.com^
-||d485.capitalgazette.com^
 ||event.newsbreak.com^
 ||tracker.curama.jp^
 ||beacons.digital.disneyadvertising.com^
@@ -50058,47 +50059,8 @@ prd.api.bleacherreport.com^
 ||wstat.ozon.ru^
 ||yield-manager.browsiprod.com^
 ||za.zingnews.vn^
-||123p.apptrigger.com^
-||123p.arrowheadaddict.com^
-||123p.badgerofhonor.com^
-||123p.bladesofteal.com^
-||123p.bloggingdirty.com^
-||123p.blogoflegends.com^
-||123p.blogredmachine.com^
-||123p.bluelinestation.com^
-||123p.broadstreetbuzz.com^
-||123p.clipperholics.com^
-||123p.factoryofsadness.co^
-||123p.glorycolorado.com^
-||123p.gradingonthecurve.com^
-||123p.hookemheadlines.com^
-||123p.hoosierstateofmind.com^
-||123p.indianafeverreport.com^
-||123p.justblogbaby.com^
-||123p.mlsmultiplex.com^
-||123p.pippenainteasy.com^
-||123p.reddevilarmada.com^
-||123p.releasetheknappen.com^
-||123p.reportingkc.com^
-||123p.ripcityproject.com^
-||123p.risingapple.com^
-||123p.sidelionreport.com^
-||123p.stripehype.com^
-||123p.terrapinstationmd.com^
-||123p.thevalkyriesblog.com^
-||123p.tipofthetower.com^
-||123p.undeadwalking.com^
-||x680.sgvtribune.com^
-||h562.pasadenastarnews.com^
-||p644.thereporter.com^
-||v476.reporterherald.com^
-||i867.journal-advocate.com^
-||h516.thereporteronline.com^
-||j423.oneidadispatch.com^
 ||api-*.hismarttv.com^
 ||log.musical.ly^
-||h353.ncadvertiser.com^
-||m700.bigrapidsnews.com^
 ||collection-endpoint-staging.herokuapp.com^
 ||d10vy5gom1ed53.cloudfront.net^
 -track-inview.
@@ -50270,6 +50232,7 @@ dlsdk.appsflyer.com^
 ||mobile-production.content-square.net^
 ||sf16-static.i18n-pglstatp.com^
 ||log.pullcenter.live^
+||log.documentmanagerpdfdocxlssale.live^
 ||mon-v*-boot.capcutapi.com^
 ||tnc-va*.capcutapi.com^
 ||mon-va*.capcutapi.com^
@@ -50569,6 +50532,7 @@ dlsdk.appsflyer.com^
 ||bikepaws.com^
 ||biologylog.com^
 ||boatcodeapp.com^
+||bookroadtest.com^
 ||boomboomcloud.com^
 ||branchborder.com^
 ||broadborder.com^
