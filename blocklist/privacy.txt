@@ -4,12 +4,13 @@
 ! Version: 1.0.0.0
 ! Homepage: https://github.com/heidayu1/DNS
 ! License: GPLv3
-! Last modified: 2026-12-04T21:09:12.605Z
+! Last modified: 2026-12-05T21:09:43.562Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
-! Rules count: 50606
+! Rules count: 50569
 !
+||wstats.cyou^
 ||pv-track.pxtrkapp.com^
 ||download.gameanalytics.com^
 ||api.rudderstack.com^
@@ -25,7 +26,6 @@
 ||collect.pravdastat.com^
 ||search-monitor.11st.co.kr^
 ||a.cdn-lab.shop^
-||ptrack.xyz^
 ||atag.adgile.media^
 ||qqcyhtl.buzz^
 ||shidazuqiuappwangzhan.com^
@@ -54,7 +54,6 @@
 ||participants.evolv.ai^
 ||media.evolv.ai^
 ||platform.datazoom.io^
-||1mythtracker.xyz^
 ||trackhorizon.nnmtools.com^
 ||js.pulseinsights.com^
 ||cs.media.net^
@@ -319,7 +318,6 @@
 ||tracker.digitalcamp.co.kr^
 ||tracker.adbinead.com^
 ||ac.ecai-report.com^
-||track.span-smt.jp^
 ||d-collector.jennifersoft.com^
 ||adsmetadata.mobileadexchange.net^
 ||track-aws.notsy.io^
@@ -48300,7 +48298,6 @@
 ||analytics.audiencecue.com^
 ||analytics.auditacontrol.com^
 ||analytics.avelarus.com^
-||analytics.axtra.digital^
 ||analytics.blurb.cam^
 ||analytics.boevcapital.com^
 ||analytics.bridged.finance^
@@ -48313,7 +48310,6 @@
 ||analytics.clivemeindl.com^
 ||analytics.codealpha.io^
 ||analytics.coolsite.cc^
-||analytics.cowsandbytes.com^
 ||analytics.crayoncubby.com^
 ||analytics.cronon.net^
 ||analytics.crosslinedigital.com^
@@ -48412,7 +48408,6 @@
 ||analytics.sklb.cloud^
 ||analytics.softedge.be^
 ||analytics.spatial-focus.net^
-||analytics.staclo.site^
 ||analytics.stanhema.com^
 ||analytics.syunputei.com^
 ||analytics.tcgcompany.app^
@@ -48596,7 +48591,6 @@
 ||stats.diacencobygg.com^
 ||stats.digital-future.berlin^
 ||stats.ditesouistiti.photo^
-||stats.doganaydin.com^
 ||stats.dossier.cv^
 ||stats.duovect.com^
 ||stats.ecogypse.com^
@@ -48654,7 +48648,6 @@
 ||stats.kraaby.com^
 ||stats.kriksunova.com^
 ||stats.krmrecords.com^
-||stats.lactic.cc^
 ||stats.larmore.io^
 ||stats.lasalledejeu.ch^
 ||stats.lastthaw.com^
@@ -48713,7 +48706,6 @@
 ||stats.tabnow.app^
 ||stats.tamarisca.fr^
 ||stats.tapinto.fun^
-||stats.techrenewal.ru^
 ||stats.tellvault.com^
 ||stats.thecelesteway.com^
 ||stats.thudoku.hu^
@@ -48750,9 +48742,7 @@
 ||t.flipworth.app^
 ||t01.dramawave.app^
 ||tilastot.tuppipeli.fi^
-||tj.cdnadmin.icu^
 ||tj.uuname.cn^
-||tj.websitestatistics.top^
 ||track.dustytater.com^
 ||track.newproduct.app^
 ||track.op-project.com^
@@ -48822,7 +48812,6 @@
 ||matomo.clogiq.eu^
 ||matomo.mymedipass.eu^
 ||matomo.youtubepisnicky.eu^
-||metrics.kiba.tools^
 ||proxy.adiktaty.sk^
 ||sgtm.sheahomes.com^
 ||stats.berkay.tools^
@@ -48854,7 +48843,6 @@
 ||visit.clipdrop.pro^
 ||a.dataroles.co^
 ||a.sixstatesignal.com^
-||admi49236.check-out.shop^
 ||analysis.watcha.cn^
 ||analytics-em.netlify.app^
 ||analytics.2et.net^
@@ -48962,7 +48950,6 @@
 ||look-at.keyameleon.app^
 ||matomo.admiralfinance.eu^
 ||matomo.amadomotor.eu^
-||matomo.amazonica.eu^
 ||matomo.apphoto.eu^
 ||matomo.badtechnik.eu^
 ||matomo.datasanalytics.com^
@@ -48981,8 +48968,6 @@
 ||matomo.universeevents.eu^
 ||media.antoniewicz.actor^
 ||metrics.homedesignai.co^
-||metrics.overwaardehypotheken.nl^
-||mt.j3udzhyj.com^
 ||p.anlo.app^
 ||p.hostedapp.one^
 ||p.leadgenjay.com^
@@ -48991,17 +48976,14 @@
 ||plausible.adsino.io^
 ||plausible.baseballops.app^
 ||plausible.webuddy.app^
-||q.oh-my-health-data.com^
 ||relay.artdecoded.app^
 ||stat.dombo.si^
 ||stat.gehrman.me^
 ||stat.ozilaigoal.com^
 ||stat.xiaomiaoyuepu.com^
 ||statics.dajiba.eu.cc^
-||statistic.xiaoxiezi886.cn^
 ||statistic.yzyc.org^
 ||statistik.jochumoriginals.ch^
-||statistik.judaschke.digital^
 ||statistik.li-life.li^
 ||stats.9180.net^
 ||stats.aiseek.dev^
@@ -49022,12 +49004,10 @@
 ||stats.comparcom.fr^
 ||stats.cratco.ru^
 ||stats.crunchtime.fun^
-||stats.cyknij.com^
 ||stats.danwood-sachsen.com^
 ||stats.dasterit.tech^
 ||stats.ddtoday.shop^
 ||stats.digitalent.dev^
-||stats.digitalprojections.studio^
 ||stats.diwanmg.wiki^
 ||stats.doischesante.be^
 ||stats.domaineouvert.fr^
@@ -49053,10 +49033,8 @@
 ||stats.informatips.fr^
 ||stats.ioamra-monchau.fr^
 ||stats.ixarea.com^
-||stats.jeffyclassify.com^
 ||stats.kandalore.pl^
 ||stats.kemperiautojokodeksas.lt^
-||stats.kwvprfcr.xyz^
 ||stats.leybeckham.eu^
 ||stats.louiegayao.ph^
 ||stats.luckx.dev^
@@ -49109,9 +49087,7 @@
 ||stats.velodirbtuve.lt^
 ||stats.victor-giroud.fr^
 ||stats.web-plus-sucre.com^
-||stats.websiteaccessibilitychecker.net^
 ||stats.weddingspace.app^
-||stats.wexinoba.icu^
 ||stats.wielkareklama.eu^
 ||stats.ynovra.fr^
 ||t.architectapp.ai^
@@ -49128,7 +49104,6 @@
 ||tracking.onetel.com.hk^
 ||tracking.pantaenius.com^
 ||tracking.wallpapers.art^
-||tracking.xn--xgbb9cef93a1s.com^
 ||trc.googleadservice.net^
 ||tuulelipp.jyrgenson.xyz^
 ||um.rubban.app^
@@ -49145,7 +49120,6 @@
 ||umami.lukron.app^
 ||umami.trackiq.com^
 ||visit.dapachecker.art^
-||visit.gmicloud.online^
 ||visit.youtubeintro.online^
 ||www.pase-analytics.com^
 ||www.sbbanalytics.com^
@@ -49243,13 +49217,11 @@
 ||stats.spottedlublin.pl^
 ||tad.tygem.com^
 ||data-track*.yingxiong.com^
-||z.cdn.protect-ad.com^
 ||clogger.nocutnews.co.kr^
 ||mon*.tiktokv.us^
 ||fpt.commerce.adobe.com^
 ||4hfvbao1ea.execute-api.ap-northeast-2.amazonaws.com^
 ||analytics.pesktop.com^
-||analytics.streamingworld.xyz^
 ||stats.bouyguestelecom.fr^
 ||analytics.azrhymes.com^
 ||analytics.luogu.me^
@@ -49337,7 +49309,6 @@ prd.api.bleacherreport.com^
 ||beacons.digital.disneyadvertising.com^
 ||telegraph.prd.api.max.com^
 ||atom-qa.warnermedia.com^
-||pixel.dev.smartnews.com^
 ||fail.adr.ec^
 ||event-dot-procolor-backend.appspot.com^
 ||analytics.ahrefs.
@@ -49414,7 +49385,6 @@ prd.api.bleacherreport.com^
 ||logging.h3z.jp^
 ||cv-tracker.stanby.com^
 ||track.ttsave.app^
-||analytics.3c5.com^
 ||analytics.waifu2x.org^
 ||metrics.quillbot.com^
 ||tracking.pennypublications.com^
@@ -49458,7 +49428,6 @@ prd.api.bleacherreport.com^
 ||analytics.netkeiba.com^
 ||stats.totalav.com^
 ||analytics.gamesdrive.net^
-||stat.ntv.ru^
 ||ca-api.cafe24data.com^
 ||tracking.tving.com^
 ||c.statcounter.com^
@@ -49468,7 +49437,6 @@ prd.api.bleacherreport.com^
 ||log.bunjang.co.kr^
 ||pixel.aws.pfnetwork.net^
 ||tracking.socketlabs.com^
-||analytics.elegela.us^
 ||analytics.code.illusion.jp^
 ||stracker.rmg.ru^
 ||mcs-*.tiktok.com^
@@ -49492,7 +49460,6 @@ prd.api.bleacherreport.com^
 ||a*.smlog.co.kr^
 ||cdn.smlog.co.kr^
 ||analytics.adultempire.com^
-||collector.cakeresume.com^
 ||track.buzzerilla.com^
 ||track.historictalk.com^
 ||track.juststarz.com^
@@ -49526,7 +49493,6 @@ prd.api.bleacherreport.com^
 ||collect.rtl.lu^
 ||tracker.hdtvcloud.com^
 ||analytics.slidesai.io^
-||idat.production.ippen.space^
 ||pixel.archive.
 ||events.webdock.io^
 ||zc.adswizz.com^
@@ -49549,7 +49515,6 @@ prd.api.bleacherreport.com^
 ||client-analytics.mts.ru^
 ||analytics-wcms.joins.net^
 ||analytics.mall.tv^
-||log.etoday.co.kr^
 ||u.zhugeapi.net^
 ||zgsdk.zhugeio.com^
 ||sgtm.simoahava.com^
@@ -49835,7 +49800,6 @@ prd.api.bleacherreport.com^
 ||pasta.esfile.duapps.com^
 ||pebed.dm-event.net^
 ||pix.sniperlog.ru^
-||pixel.bridge.dooca.store^
 ||pixel.bullion.media^
 ||pixel.carambo.la^
 ||pixel.cdnwidget.com^
@@ -50128,7 +50092,6 @@ dlsdk.appsflyer.com^
 ||stats.*.rongnav.com^
 ||lw-c-log.lastwarapp.com^
 ||mssdk.capcutapi.us
-||dlog-config.uu.cc^
 ||ms-report.uu.cc^
 ||api-access.pangolin-sdk-toutiao1.com^
 ||prebid-server-canary.ifunny.co^
@@ -50468,6 +50431,7 @@ dlsdk.appsflyer.com^
 ||bikepaws.com^
 ||biologylog.com^
 ||boatcodeapp.com^
+||bookroadtest.com^
 ||boomboomcloud.com^
 ||branchborder.com^
 ||broadborder.com^
@@ -50553,7 +50517,6 @@ dlsdk.appsflyer.com^
 ||radexports.com^
 ||radiantcanopy.com^
 ||radiosfax.com^
-||readourminds.com^
 ||readysetcard.com^
 ||refundradar.com^
 ||regexmail.com^
