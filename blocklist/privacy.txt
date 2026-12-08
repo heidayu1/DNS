@@ -4,11 +4,11 @@
 ! Version: 1.0.0.0
 ! Homepage: https://github.com/heidayu1/DNS
 ! License: GPLv3
-! Last modified: 2026-12-07T21:10:39.939Z
+! Last modified: 2026-12-08T21:11:09.729Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
-! Rules count: 50960
+! Rules count: 50930
 !
 ||wstats.cyou^
 ||pv-track.pxtrkapp.com^
@@ -18,15 +18,12 @@
 ||actone.app^
 ||oswstat.cc^
 ||qqcyxhh.buzz^
-||static-layer.pro^
-||vistalid-statistiques.fr^
 ||radar.snitcher.com^
 ||cdn.snitcher.com^
 ||apmginternational.matomo.cloud^
 ||collect.pravdastat.com^
 ||search-monitor.11st.co.kr^
 ||a.cdn-lab.shop^
-||ptrack.xyz^
 ||atag.adgile.media^
 ||qqcyhtl.buzz^
 ||shidazuqiuappwangzhan.com^
@@ -47,7 +44,6 @@
 ||clickhouse-collector.*.prod.plat.agency^
 ||metrics-web.help^
 ||welovedata.go2cloud.org^
-||monitoragc.xyz^
 ||alpha-collector-statistics.nhn-commerce.com^
 ||delivery.dighty.com^
 ||bapi-*.moengage.com^
@@ -99,6 +95,7 @@
 ||event.airbridge.io^
 ||stats.spreadsimple.com^
 ||sdk-log.airbridge.io^
+||trk.analytics.wisetracker.co.kr^
 ||data.armexdef.uk^
 ||video-intel.pixels.ai^
 ||analytics.pixels.ai^
@@ -130,7 +127,6 @@
 ||analytics.adjust.com^
 ||analytics.adjust.world^
 ||watchtower.graindata.com^
-||cdnlogs.org^
 ||onelinksmartscript.appsflyer.com^
 ||api-pixels.easyadsapp.com^
 ||install*.zonastat.com^
@@ -17607,7 +17603,6 @@
 ||fpa-api.travelpulse.com^
 ||fpa-api.travelpulsequebec.ca^
 ||fpa-api.travelweekly.com^
-||fpa-cdn.abovethelaw.com^
 ||fpa-cdn.amimagazine.global^
 ||fpa-cdn.amontalenti.com^
 ||fpa-cdn.apollo-magazine.com^
@@ -17657,7 +17652,6 @@
 ||fpa-cdn.travelagewest.com^
 ||fpa-cdn.travelweekly-asia.com^
 ||fpa-cdn.votebeat.org^
-||fpa-events.abovethelaw.com^
 ||fpa-events.apollo-magazine.com^
 ||fpa-events.breakingdefense.com^
 ||fpa-events.centralmaine.com^
@@ -17689,7 +17683,6 @@
 ||fpa-events.polksports.com^
 ||fpa-events.pressherald.com^
 ||fpa-events.prideofdetroit.com^
-||fpa-events.propublica.org^
 ||fpa-events.spectator.com.au^
 ||fpa-events.sunjournal.com^
 ||fpa-events.tampabay28.com^
@@ -20345,7 +20338,6 @@
 ||ea.epicads.ro^
 ||ec-ntfy-stage-gtm.ntfy.tech^
 ||ec-sk-stage-gtm.ntfy.tech^
-||edge.bellcollectibles.com^
 ||edge.easytradetr.com^
 ||edge.grile-admitere.ro^
 ||edge.madebysociety.ro^
@@ -27890,7 +27882,6 @@
 ||api.superduperhats.com^
 ||api.superembalagem.com.br^
 ||api.superkidsfantasia.com.br^
-||api.supernovafoods.com.br^
 ||api.svan.com.br^
 ||api.svyataya.ro^
 ||api.tagging-control-adt.site^
@@ -49497,7 +49488,6 @@
 ||eu-tracks.trackingplan.com^
 ||tracks.trackingplan.com^
 ||stat.s.ee^
-||track.esteban.fr^
 ||tips.delt.io^
 ||servt.ergadx.com^
 ||data-www-weaver.wanted.co.kr^
@@ -49820,6 +49810,7 @@ prd.api.bleacherreport.com^
 ||track.americansongwriter.com^
 ||analytics.cookiefirst.dev^
 ||tracker.dalso.org^
+||health-metrics-api.setapp.com^
 ||log.api.useinsider.com^
 ||hit.api.useinsider.com^
 ||ss.azuremagazine.com^
@@ -50428,7 +50419,9 @@ dlsdk.appsflyer.com^
 ||track.appsflyer.com^
 ||validate.appsflyer.com^
 ||wa.appsflyer.com^
+||sngmta.qq.com^
 ||adj.st^
+||logging.zozo.com^
 ||collector.snowplow.supercell.com^
 ||w.inmobi.com^
 ||pbs.inmobi.com^
@@ -50466,7 +50459,6 @@ dlsdk.appsflyer.com^
 ||analytics.oliveapp.net^
 ||dtcollect.newsbang.com^
 ||census-app.scorecardresearch.com^
-||moai-dev-samsung.com^
 ||qmds-dev-samsung.com^
 ||analytics-stg.samsungknox.com^
 ||attr-logs.*.amazonaws.com^
@@ -50760,6 +50752,7 @@ dlsdk.appsflyer.com^
 ||mcs-va-*.tiktokv.com^
 ||upoll.umengcloud.com^
 ||utop.umengcloud.com^
+||analy.qq.com^
 @@||redirect.appmetrica.yandex.net^
 @@||redirect.appmetrica.yandex.com^
 @@||79423.analytics.edgekey.net^|
@@ -50781,7 +50774,6 @@ dlsdk.appsflyer.com^
 ||absurdapple.com^
 ||adamantsnail.com^
 ||addictedattention.com^
-||addmoves.com^
 ||admiral.pub^
 ||admiralproxied.com^
 ||adorableanger.com^
@@ -50794,20 +50786,18 @@ dlsdk.appsflyer.com^
 ||appsecstudio.com^
 ||atticassets.com^
 ||averageactivity.com^
-||azuremystique.com^
 ||badgeboat.com^
 ||badgerabbit.com^
 ||badgevolcano.com^
+||bikeparade.net^
 ||bikepaws.com^
 ||biologylog.com^
-||biotechnologysciences.com^
 ||boatcodeapp.com^
 ||boomboomcloud.com^
 ||branchborder.com^
 ||broadborder.com^
 ||broaddoor.com^
 ||buttonladybug.com^
-||cageylogic.com^
 ||catalogcake.com^
 ||cdnral.com^
 ||chademocharge.com^
@@ -50815,22 +50805,17 @@ dlsdk.appsflyer.com^
 ||chipcardice.com^
 ||chipperisle.com^
 ||cicdserver.com^
-||clearclips.com^
 ||cloudhustles.com^
 ||cloudjumbo.com^
 ||cloudninefresh.com^
 ||colossalclouds.com^
-||commitlogs.com^
-||contentwiki.com^
 ||crashpandas.com^
 ||createdip.com^
 ||curlycannon.com^
-||damagedadvice.com^
 ||datastoried.com^
 ||dazzlescript.com^
 ||deltadigs.com^
 ||dependenttrip.com^
-||dorsalapp.com^
 ||dyecloud.com^
 ||elusivecascade.com^
 ||embellishedmeadow.com^
@@ -50850,18 +50835,14 @@ dlsdk.appsflyer.com^
 ||golfcartlaws.com^
 ||grayreceipt.com^
 ||gripcorn.com^
-||groglog.com^
 ||guestpixel.net^
 ||gulliblegrip.com^
-||headbandeau.com^
-||headfresher.com^
 ||headydegree.com^
 ||hippocat.com^
 ||hippojump.com^
 ||idlecollect.com^
 ||incomehippo.com^
 ||irelandroad.com^
-||livelumber.com^
 ||loaddisplay.com^
 ||logicalminds.net^
 ||logomet.com^
@@ -50877,7 +50858,6 @@ dlsdk.appsflyer.com^
 ||mediatescarf.com^
 ||midnightmead.com^
 ||mutemailbox.com^
-||neatshade.com^
 ||niftygraphs.com^
 ||noslipfall.com^
 ||nullradar.com^
@@ -50889,27 +50869,20 @@ dlsdk.appsflyer.com^
 ||owlreporter.com^
 ||pastoralroad.com^
 ||pawsnug.com^
-||pipsgain.com^
 ||piquantmeadow.com^
 ||pixeledhub.com^
-||pixelmoonstudio.com^
 ||pixeltrouble.com^
 ||pixelvariety.com^
 ||purposepipe.com^
 ||q20jqurls0y7gk8.info^
-||quadquality.com^
 ||radexports.com^
 ||radiantcanopy.com^
-||radioless.com^
 ||radiosfax.com^
-||readourminds.com^
 ||readysetcard.com^
-||recipearena.com^
 ||refundradar.com^
 ||regexmail.com^
 ||rhetoricalactivity.com^
 ||roaddynamics.com^
-||roadsagain.com^
 ||sadloaf.com^
 ||sagetrack.net^
 ||saladfuel.com^
@@ -50951,15 +50924,12 @@ dlsdk.appsflyer.com^
 ||thoseshades.com^
 ||toolcapital.com^
 ||topsecretapp.net^
-||tradedeli.com^
 ||traderbyte.com^
 ||tradetooth.com^
 ||treadbun.com^
 ||triplelarge.com^
 ||tritebadge.com^
-||troubleshade.com^
 ||verbacademy.com^
-||visualcommservices.com^
 ||vividmeadow.com^
 ||voyagemonitoring.com^
 ||wellgroomedapparel.com^
