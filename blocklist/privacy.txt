@@ -4,12 +4,13 @@
 ! Version: 1.0.0.0
 ! Homepage: https://github.com/heidayu1/DNS
 ! License: GPLv3
-! Last modified: 2026-12-10T21:12:06.980Z
+! Last modified: 2026-12-11T21:12:34.901Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
 ! Rules count: 50923
 !
+||events.easyterra.com^
 ||wstats.cyou^
 ||pv-track.pxtrkapp.com^
 ||download.gameanalytics.com^
@@ -3589,6 +3590,7 @@
 ||adtd.parfumdreams.se^
 ||aem-analytics.nortonrosefulbright.com^
 ||aep-data.travelguard.com^
+||aep.analytics.bpi.com.ph^
 ||aialp.aia.test.ajo.adobe.com^
 ||ainu.intel.vn^
 ||ajo-data.levtech-direct.jp^
@@ -48968,7 +48970,6 @@
 ||stats.flyingcaraivideo.com^
 ||stats.foradabolha.digital^
 ||stats.fretudes.app^
-||stats.futurdigital.fr^
 ||stats.geumseongyoon.com^
 ||stats.ghiles.shop^
 ||stats.gochalkboard.com^
@@ -49577,7 +49578,6 @@
 ||fpt.commerce.adobe.com^
 ||4hfvbao1ea.execute-api.ap-northeast-2.amazonaws.com^
 ||analytics.pesktop.com^
-||analytics.azrhymes.com^
 ||analytics.luogu.me^
 ||ad-bls-tracking.lemino.docomo.ne.jp^
 ||logstash-*.radio-canada.ca^
@@ -50835,7 +50835,6 @@ dlsdk.appsflyer.com^
 ||idlecollect.com^
 ||incomehippo.com^
 ||irelandroad.com^
-||leadlatte.com^
 ||loaddisplay.com^
 ||logicalminds.net^
 ||logomet.com^
@@ -50862,6 +50861,7 @@ dlsdk.appsflyer.com^
 ||owlreporter.com^
 ||pastoralroad.com^
 ||pawsnug.com^
+||pipeopal.com^
 ||piquantmeadow.com^
 ||pixeledhub.com^
 ||pixeltrouble.com^
