@@ -4,14 +4,14 @@
 ! Version: 1.0.0.0
 ! Homepage: https://github.com/heidayu1/DNS
 ! License: GPLv3
-! Last modified: 2026-12-11T21:12:34.901Z
+! Last modified: 2026-12-12T21:13:03.254Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
-! Rules count: 50923
+! Rules count: 50927
 !
+||stats.crustat.com^
 ||events.easyterra.com^
-||wstats.cyou^
 ||pv-track.pxtrkapp.com^
 ||download.gameanalytics.com^
 ||api.rudderstack.com^
@@ -3590,7 +3590,6 @@
 ||adtd.parfumdreams.se^
 ||aem-analytics.nortonrosefulbright.com^
 ||aep-data.travelguard.com^
-||aep.analytics.bpi.com.ph^
 ||aialp.aia.test.ajo.adobe.com^
 ||ainu.intel.vn^
 ||ajo-data.levtech-direct.jp^
@@ -4167,7 +4166,6 @@
 ||data.connect.riolasvegas.com^
 ||data.consultoria.xpi.com.br^
 ||data.consumer.lilly.com^
-||data.conta.santander.com.br^
 ||data.contact.church-footwear.com^
 ||data.contact.firststop.fr^
 ||data.contact.marchesi1824.com^
@@ -15846,7 +15844,6 @@
 ||airs.adpinfo.com^
 ||apac.adpinfo.com^
 ||apps.imaginecommunications.com^
-||apps.relationshipone.com^
 ||apps1.relationshipone.com^
 ||ast-en.adp.ca^
 ||ast-fr.adp.ca^
@@ -17602,6 +17599,7 @@
 ||fpa-api.travelpulse.com^
 ||fpa-api.travelpulsequebec.ca^
 ||fpa-api.travelweekly.com^
+||fpa-cdn.abovethelaw.com^
 ||fpa-cdn.amimagazine.global^
 ||fpa-cdn.amontalenti.com^
 ||fpa-cdn.apollo-magazine.com^
@@ -17651,6 +17649,7 @@
 ||fpa-cdn.travelagewest.com^
 ||fpa-cdn.travelweekly-asia.com^
 ||fpa-cdn.votebeat.org^
+||fpa-events.abovethelaw.com^
 ||fpa-events.apollo-magazine.com^
 ||fpa-events.breakingdefense.com^
 ||fpa-events.centralmaine.com^
@@ -17682,6 +17681,7 @@
 ||fpa-events.polksports.com^
 ||fpa-events.pressherald.com^
 ||fpa-events.prideofdetroit.com^
+||fpa-events.propublica.org^
 ||fpa-events.spectator.com.au^
 ||fpa-events.sunjournal.com^
 ||fpa-events.tampabay28.com^
@@ -20222,6 +20222,7 @@
 ||data.theonlineglassshop.co.uk^
 ||data.therookie.pl^
 ||data.thikishop.gr^
+||data.thorstenkoch-defi.com^
 ||data.thriftees-fashion.com^
 ||data.thuiswellness.nl^
 ||data.tipsy.hr^
@@ -20336,6 +20337,7 @@
 ||ea.epicads.ro^
 ||ec-ntfy-stage-gtm.ntfy.tech^
 ||ec-sk-stage-gtm.ntfy.tech^
+||edge.bellcollectibles.com^
 ||edge.easytradetr.com^
 ||edge.grile-admitere.ro^
 ||edge.madebysociety.ro^
@@ -48637,6 +48639,8 @@
 ||tk.assurlandpro.com^
 ||tk.boutique.capital.fr^
 ||tk.illicado.com^
+||prod.events.mwm-publishing-platform.mwmwebapis.com^
+||vitals-prod-*.run.app^
 ||telemetry.*.oraclecloud.com^
 ||events.*.oci.oraclecloud.com^
 ||logging.*.oci.oraclecloud.com^
@@ -49589,6 +49593,7 @@
 ||h5collector.miyoushe.com^
 ||public-data-api.miyoushe.com^
 ||h5log-api-dualstack.miyoushe.com^
+||stats.traffective.cloud^
 ||analytics.cosmopolitanmag.com.tr^
 ||clck.edadeal.ru^
 ||beehiiv-adnetwork-production.s*.amazonaws.com^
@@ -50861,7 +50866,6 @@ dlsdk.appsflyer.com^
 ||owlreporter.com^
 ||pastoralroad.com^
 ||pawsnug.com^
-||pipeopal.com^
 ||piquantmeadow.com^
 ||pixeledhub.com^
 ||pixeltrouble.com^
