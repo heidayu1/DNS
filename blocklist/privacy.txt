@@ -4,11 +4,11 @@
 ! Version: 1.0.0.0
 ! Homepage: https://github.com/heidayu1/DNS
 ! License: GPLv3
-! Last modified: 2026-12-15T17:29:23.900Z
+! Last modified: 2026-12-16T17:29:53.994Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
-! Rules count: 37817
+! Rules count: 37819
 !
 ||aronstats.com^
 ||bistat.us^
@@ -151,6 +151,7 @@
 ||analytics.qushad.com^
 ||logger.torimochi-ad.net^
 ||zdw.w8.com.cn^
+||pbjs-stream.bydata.com^
 ||collector*.ex.co^
 ||cdn.sov.stream^
 ||cdn.mircheigeshoa.com^
@@ -36524,7 +36525,6 @@
 ||spa-tracker*.spapi.io^
 ||unif-id.ssp.inmobi.com^
 ||telemetry.sdk.inmobi.com^
-||android-tv-beacons.xumo.com^
 ||ams-beacons.xumo.com^
 ||telemetry.microsoft.us^
 ||analytics.heistotron.uk^
@@ -36978,6 +36978,7 @@ prd.api.bleacherreport.com^
 ||eventbus.intuit.com^
 ||eventlog.inspsearchapi.com^
 ||events-api*.outfit7.com^
+||events.cardsmobile.ru^
 ||events.jora.com^
 ||events.newsroom.bi^
 ||events.release.narrativ.com^
@@ -37759,6 +37760,7 @@ dlsdk.appsflyer.com^
 ||pixeledhub.com^
 ||pixeltrouble.com^
 ||pixelvariety.com^
+||podstudioapp.com^
 ||purposepipe.com^
 ||q20jqurls0y7gk8.info^
 ||radexports.com^
