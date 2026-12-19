@@ -4,7 +4,7 @@
 ! Version: 1.0.0.0
 ! Homepage: https://github.com/heidayu1/DNS
 ! License: GPLv3
-! Last modified: 2026-12-18T17:30:54.648Z
+! Last modified: 2026-12-19T17:31:23.918Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -432,7 +432,6 @@
 ||cdn-xp-ingest.edge.apple^
 ||partiality.itunes.apple.com.edgekey.net^
 ||experiments.apple.com.edgekey.net^
-||iadsdk.apple.com.edgekey.net^
 ||xp.apple.com.edgekey.net^
 ||cstat.apple.com.edgesuite.net^
 ||searchads.apple.com.edgesuite.net^
@@ -482,7 +481,8 @@
 ||raka.bing.com^
 ||c.bingapis.com^
 ||measure.office.net.edgesuite.net^
-||75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net^
+||js.monitor.azure.com.homeonair.net^
+||measure.office.com.homeonair.net^
 ||measure.office.net.homeonair.net^
 ||auc-visio-telemetry.officeapps.live.com^
 ||brc-visio-telemetry.officeapps.live.com^
@@ -577,6 +577,7 @@
 ||rad.live.com^
 ||ssw.live.com^
 ||watson.live.com^
+||measure.office.net.wifi.microdoc.com^
 ||logs.appsource.microsoft.com^
 ||pipe.aria.microsoft.com^
 ||collector.azure.microsoft.cloud^
@@ -660,7 +661,6 @@
 ||s-ring-fallback.msedge.net^
 ||t-ring.msedge.net^
 ||t-ring-fallback.msedge.net^
-||t-ring-fallback-s2.msedge.net^
 ||t-ring-fallbacks1.msedge.net^
 ||t-ring-s2.msedge.net^
 ||t-ring-trafficshield.msedge.net^
@@ -1388,7 +1388,6 @@
 ||analytics16-normal-alisg.tiktok.com^
 ||business-api.tiktok.com^
 ||location.tiktok.com^
-||location-i18n.tiktok.com^
 ||mcs-i18n.tiktok.com^
 ||mcs-sg.tiktok.com^
 ||mcs-va.tiktok.com^
