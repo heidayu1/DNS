@@ -4,11 +4,11 @@
 ! Version: 1.0.0.0
 ! Homepage: https://github.com/heidayu1/DNS
 ! License: GPLv3
-! Last modified: 2026-12-20T17:31:50.921Z
+! Last modified: 2026-12-21T17:32:19.789Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
-! Rules count: 37823
+! Rules count: 37826
 !
 ||centinelanalytica.com^
 ||aronstats.com^
@@ -17,6 +17,7 @@
 ||statistiche.ch^
 ||stats.crustat.com^
 ||events.easyterra.com^
+||stats.bingr.one^
 ||pv-track.pxtrkapp.com^
 ||download.gameanalytics.com^
 ||api.rudderstack.com^
@@ -36942,6 +36943,7 @@ prd.api.bleacherreport.com^
 ||collector.hamsterix.
 ||collector.leaddyno.com^
 ||collector.prod.expedia.com^
+||collector.pulse-internal-pre.schibsted.io^
 ||collector.roistat.com^
 ||collector.statowl.com^
 ||collector.trendmd.com^
@@ -37701,6 +37703,7 @@ dlsdk.appsflyer.com^
 ||colossalclouds.com^
 ||crashpandas.com^
 ||createdip.com^
+||cuppadoodle.com^
 ||curlycannon.com^
 ||datastoried.com^
 ||dazzlescript.com^
