@@ -4,7 +4,7 @@
 ! Version: 1.0.0.0
 ! Homepage: https://github.com/heidayu1/DNS
 ! License: GPLv3
-! Last modified: 2026-12-21T17:32:21.203Z
+! Last modified: 2026-12-22T17:32:49.968Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -504,7 +504,9 @@
 ||flashtalking.com^
 ||rubiconproject.com^
 ||fyber.com^
-||onthe.io^
+||cdn.onthe.io^
+||i.onthe.io^
+||tt.onthe.io^
 ||innity.net^
 ||woopra.com^
 ||trafficjunky.net^
@@ -1094,12 +1096,16 @@
 ||adrcdn.com^
 ||adrcntr.com^
 ||bidvertiser.com^
+||adexchange.connatix.com^
+||adserver.connatix.com^
 ||assets.connatix.com^
+||cdm.connatix.com^
 ||ck.connatix.com^
 ||cks.connatix.com^
 ||ins.connatix.com^
 ||lit.connatix.com^
 ||pl.connatix.com^
+||prebid-server.connatix.com^
 ||myfastcdn.com^
 ||lalaping.com^
 ||wowreality.info^
@@ -2094,6 +2100,8 @@
 ||cdn12359286.ahacdn.me^
 ||cdn18685953.ahacdn.me^
 ||cdn19641441.ahacdn.me^
+||cdn22904910.ahacdn.me^
+||cdn26121759.ahacdn.me^
 ||cdn28786515.ahacdn.me^
 ||cdn38871181.ahacdn.me^
 ||cdn40657009.ahacdn.me^
@@ -2101,8 +2109,10 @@
 ||cdn45602216.ahacdn.me^
 ||cdn45892007.ahacdn.me^
 ||cdn46501877.ahacdn.me^
+||cdn54405831.ahacdn.me^
 ||cdn61962044.ahacdn.me^
 ||cdn62004373.ahacdn.me^
+||cdn62542989.ahacdn.me^
 ||cdn65182383.ahacdn.me^
 ||cdn72891311.ahacdn.me^
 ||cdn81910013.ahacdn.me^
@@ -2681,10 +2691,11 @@
 ||collector-pxrf8vapwa.px-client.net^
 ||ads.sportradar.com^
 ||deviatetracking.com^
-||events.gfe.nvidia.com^
 ||gx-target-experiments-frontend-api.gx.nvidia.com^
 ||prod.otel.kaizen.nvidia.com^
+||events.gfe.nvidia.com^
 ||telemetry.gfe.nvidia.com^
+||telemetry.data.nvidia.com^
 ||promo.psvgamestudio.com^
 ||psvpromo.psvgamestudio.com^
 ||trackdesk.com^
@@ -2813,6 +2824,9 @@
 ||fozekikikiminu.com^
 ||juneworewyjyna.com^
 ||pbxai.com^
+||events.split.io^
+||telemetry.split.io^
+||p7cloud.net^
 ||adtimaserver.vn^
 ||eclick.vn^
 ||admicro.vn^
@@ -4907,6 +4921,7 @@
 ||bewilderedblade.com^
 ||bfwzpynoz.com^
 ||bg4nxu2u5t.com^
+||bgtwknxqlpp.com^
 ||bharalhallahs.com^
 ||bhcumsc.com^
 ||bhjkpnfsgejvo.com^
@@ -5025,6 +5040,7 @@
 ||bronzecedarleaf.com^
 ||browsecoherentunrefined.com^
 ||browser-update.org^
+||brtggxecmgxexa.com^
 ||bruisebaseball.com^
 ||brutishlylifevoicing.com^
 ||brygella.com^
@@ -5299,6 +5315,7 @@
 ||concert.io^
 ||concertads-configs.vox-cdn.com^
 ||config.safedk.com^
+||conjecturalair-shiponce.com^
 ||conjunctionrepresentativepowerless.com^
 ||connection1safety.com^
 ||connextra.com^
@@ -5465,6 +5482,7 @@
 ||d3rjndf2qggsna.cloudfront.net^
 ||d3u598arehftfk.cloudfront.net^
 ||d3v3bqdndm4erx.cloudfront.net^
+||dabzkorak.in^
 ||dadgah.org^
 ||dads.wedobest.com.cn^
 ||dadsimz.com^
@@ -5841,6 +5859,7 @@
 ||flowgo.com^
 ||fluencypierre.com^
 ||flyingsquirellsmooch.com^
+||fmituzwu.de^
 ||fnbauniukvi.com^
 ||fnzocmpkp.com^
 ||fo.nattierfalsest.rest^
@@ -6125,6 +6144,7 @@
 ||hppvkbfcuq.com^
 ||hpzplstvlj.com^
 ||hqhxfrcxxky.com^
+||hqoobutlpmuai.com^
 ||htlbid.com^
 ||httpool.com^
 ||hue2n.com^
@@ -6230,6 +6250,7 @@
 ||influencedsuited.com^
 ||infopicked.com^
 ||information.com^
+||infoxnet.org^
 ||ingameads.gameloft.com^
 ||inkfeedmausoleum.com^
 ||inklinkor.com^
@@ -6413,6 +6434,7 @@
 ||kontera.com^
 ||korgiejoinyou.com^
 ||kostprice.com^
+||kqulinyfwbkyef.com^
 ||kqzyfj.com^
 ||krisydark.com^
 ||krjxhvyyzp.com^
@@ -6535,6 +6557,7 @@
 ||lwxoothcoq.com^
 ||lyssapebble.com^
 ||lytics.io^
+||lz.korunaunbrand.com^
 ||lziawdwi.in^
 ||lzjl.com^
 ||lzoazzruvkze.com^
@@ -6995,6 +7018,7 @@
 ||onlinerewardcenter.com^
 ||onmanectrictor.com^
 ||onmawmojth.com^
+||onmgaqjtedci.in^
 ||onmobile.com^
 ||onstunkyr.com^
 ||onwardperishvaluables.com^
@@ -7082,6 +7106,7 @@
 ||pagiwp.com^
 ||palaceunlituntouched.com^
 ||palaroleg.guru^
+||palatablebunch.com^
 ||paleleaf.com^
 ||pallet.fm^
 ||panclndhgcpktf.com^
@@ -7349,6 +7374,7 @@
 ||pushpong.net^
 ||pushqwer.com^
 ||pushsar.com^
+||pushub.net^
 ||pusishegre.com^
 ||puwpush.com^
 ||pvclouds.com^
@@ -7963,6 +7989,7 @@
 ||tb.baimgfroggd.site^
 ||tcads.net^
 ||tcugibodvow.in^
+||td.antsyunboned.com^
 ||tealeaf.com^
 ||tealium.com^
 ||tealiumiq.com^
@@ -8480,6 +8507,7 @@
 ||wucdrynukof.in^
 ||wuzbhjpvsf.com^
 ||wvhba6470p.com^
+||ww.ozotypealisp.com^
 ||wwpvpbktgoets.space^
 ||www-banner.chat.ru^
 ||www.adexchangetracker.com^
@@ -8870,7 +8898,6 @@
 ||events.ocdn.eu^
 ||events.redditmedia.com^
 ||events.shoplytics.com^
-||events.split.io^
 ||events.statsigapi.net^
 ||everestjs.net^
 ||eviltracker.net^
