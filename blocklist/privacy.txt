@@ -4,11 +4,11 @@
 ! Version: 1.0.0.0
 ! Homepage: https://github.com/heidayu1/DNS
 ! License: GPLv3
-! Last modified: 2026-12-23T11:46:12.838Z
+! Last modified: 2026-12-24T11:46:42.857Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
-! Rules count: 37825
+! Rules count: 37830
 !
 ||aronstats.com^
 ||bistat.us^
@@ -34604,6 +34604,7 @@
 ||tk.assurland.com^
 ||tk.assurlandpro.com^
 ||tk.illicado.com^
+||monitoring.senpai.house^
 ||sqm.telemetry.microsoft.com^
 ||157.230.3.9.sslip.io^
 ||43-153-84-160.sslip.io^
@@ -34952,6 +34953,7 @@
 ||cdn.spinfincasino1.cz^
 ||cdn.talismania1.cz^
 ||cdn.ukwageraudit.co.uk^
+||cdn.upilink.in^
 ||cdntj.y4.hk^
 ||co.vaadamalli.com^
 ||coconut.aiapply.co^
@@ -36622,6 +36624,9 @@ prd.api.bleacherreport.com^
 ||collector-*.px-cdn.net^
 ||acr-*-prd.samsungcloud.tv^
 .prod.pr.analytics.console.aws.a2z.com
+||log.shortbread.console.api.aws^
+||shortbread.analytics.console.aws.a2z.com^
+||tools.shortbread.panorama.console.api.aws^
 ||trck.*.prod-na.turntable.sonic.advertising.amazon.dev^
 ||telemetry.insights.video.a2z.com^
 ||event.newsbreak.com^
