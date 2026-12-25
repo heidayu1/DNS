@@ -9,7 +9,7 @@
       "name": "AdGuard Tracking Protection filter — first-party trackers",
       "source": "https://adguardteam.github.io/AdguardFilters/SpywareFilter/sections/tracking_servers_firstparty.txt",
       "type": "adblock",
-      "exclusions": [".de^",".nl^",".kr^",".br^",".au^",".fr^",".org^",".hu^",".no^",".ie^",".ca^",".se^",".it^",".fi^",".app^",".ai^",".dk^"],
+      "exclusions": [".de^",".eu^",".nl^",".kr^",".br^",".au^",".fr^",".org^",".hu^",".no^",".ie^",".ca^",".se^",".it^",".fi^",".app^",".ai^",".dk^"],
       "transformations": [
         "RemoveComments",
         "Compress"
@@ -19,7 +19,7 @@
       "name": "AdGuard Tracking Protection filter — mobile trackers",
       "source": "https://adguardteam.github.io/AdguardFilters/SpywareFilter/sections/mobile.txt",
       "type": "adblock",
-      "exclusions": [".de^",".nl^",".kr^",".br^",".au^",".fr^",".org^",".hu^",".no^",".ie^",".ca^",".se^",".it^",".fi^",".app^",".ai^",".dk^"],
+      "exclusions": [".de^",".eu^",".nl^",".kr^",".br^",".au^",".fr^",".org^",".hu^",".no^",".ie^",".ca^",".se^",".it^",".fi^",".app^",".ai^",".dk^"],
       "transformations": [
         "RemoveComments",
         "Compress"
