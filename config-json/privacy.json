@@ -22,17 +22,6 @@
         "RemoveComments",
         "Compress"
       ]
-    },
-    {
-      "name": "AdGuard Tracking Protection filter — third-party trackers",
-      "source": "https://adguardteam.github.io/AdguardFilters/SpywareFilter/sections/tracking_servers.txt",
-      "type": "adblock",
-      "inclusions_sources": ["./blocklist/inclusion.txt"],
-      "exclusions": [".de^",".nl^",".kr^",".br^",".au^",".fr^",".org^",".hu^",".no^",".ie^",".ca^",".se^",".it^",".fi^",".app^",".ai^",".dk^"],
-      "transformations": [
-        "RemoveComments",
-        "Compress"
-      ]
     }
   ],
   "transformations": [
