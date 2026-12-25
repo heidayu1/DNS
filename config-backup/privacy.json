@@ -9,10 +9,11 @@
       "name": "AdGuard Tracking Protection filter",
       "source": "https://filters.adtidy.org/extension/chromium/filters/3.txt",
       "type": "adblock",
+      "inclusions_sources": ["./blocklist/inclusion.txt"],
+      "exclusions": [".de^",".nl^",".kr^",".br^",".au^",".fr^",".org^",".hu^",".no^",".ie^",".ca^",".se^",".it^",".fi^",".app^",".ai^",".dk^"],
       "transformations": [
         "RemoveComments",
-        "Compress",
-        "Validate"
+        "Compress"
       ]
     }
   ],
