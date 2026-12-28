@@ -10,7 +10,7 @@
       "source": "https://badmojr.github.io/1Hosts/Lite/adblock.txt",
       "type": "adblock",
       "inclusions_sources": ["./blocklist/inclusion.txt"],
-      "exclusions": [".de^",".nl^",".kr^",".br^",".au^",".fr^",".org^",".hu^",".no^",".ie^",".ca^",".se^",".it^",".fi^",".app^",".ai^",".dk^"],
+      "inclusions": [".com^",".net^",".io^",".ru^",".cn^",".vn^"],
       "transformations": [
         "RemoveComments",
         "Compress"
@@ -21,7 +21,18 @@
       "source": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.mini.txt",
       "type": "adblock",
       "inclusions_sources": ["./blocklist/inclusion.txt"],
-      "exclusions": [".de^",".nl^",".kr^",".br^",".au^",".fr^",".org^",".hu^",".no^",".ie^",".ca^",".se^",".it^",".fi^",".app^",".ai^",".dk^"],
+      "inclusions": [".com^",".net^",".io^",".ru^",".cn^",".vn^"],
+      "transformations": [
+        "RemoveComments",
+        "Compress"
+      ]
+    },
+    {
+      "name": "oisd small",
+      "source": "https://small.oisd.nl/",
+      "type": "adblock",
+      "inclusions_sources": ["./blocklist/inclusion.txt"],
+      "inclusions": [".com^",".net^",".io^",".ru^",".cn^",".vn^"],
       "transformations": [
         "RemoveComments",
         "Compress"
