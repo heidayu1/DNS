@@ -1,6 +1,6 @@
 {
   "name": "HostVN",
-  "description": "DNS block list that can be used for AdGuardHome. Source from https://github.com/bigdargon.",
+  "description": "DNS block list that can be used for AdGuardHome. Source from https://github.com/bigdargon, https://http://abpvn.com.",
   "homepage": "https://github.com/heidayu1/DNS",
   "license": "GPLv3",
   "version": "1.0.0.0",
@@ -8,6 +8,15 @@
     {
       "name": "HostVN",
       "source": "https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts",
+      "type": "hosts",
+      "transformations": [
+        "RemoveComments",
+        "Compress"
+      ]
+    },
+    {
+      "name": "VNM: ABPVN List",
+      "source": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_16.txt",
       "type": "hosts",
       "transformations": [
         "RemoveComments",
