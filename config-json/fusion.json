@@ -1,6 +1,6 @@
 {
   "name": "AdGuard Fusion",
-  "description": "DNS block list that can be used for AdGuardHome. Source from https://github.com/badmojr/1Hosts, https://github.com/hagezi/dns-blocklists .",
+  "description": "DNS block list that can be used for AdGuardHome. Source from https://github.com/badmojr/1Hosts, https://github.com/hagezi/dns-blocklists, https://oisd.nl .",
   "homepage": "https://github.com/heidayu1/DNS",
   "license": "GPLv3",
   "version": "1.0.0.0",
@@ -27,7 +27,7 @@
     },
     {
       "name": "oisd small",
-      "source": "https://small.oisd.nl/",
+      "source": "https://small.oisd.nl",
       "type": "adblock",
       "inclusions": [".vn^"],
       "transformations": [
