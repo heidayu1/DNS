@@ -46,5 +46,6 @@
     "TrimLines",
     "InsertFinalNewLine",
     "RemoveEmptyLines"
-  ]
+  ],
+  "inclusions": [".com^",".net^",".io^",".cn^",".ru^",".us^",".vn^"]
 }
