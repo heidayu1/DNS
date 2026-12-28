@@ -1,6 +1,6 @@
 {
   "name": "AdGuard Fusion",
-  "description": "DNS block list that can be used for AdGuardHome. Source from https://github.com/badmojr/1Hosts, https://github.com/hagezi/dns-blocklists, https://oisd.nl.",
+  "description": "DNS block list that can be used for AdGuardHome. Source from https://github.com/badmojr/1Hosts, https://github.com/hagezi/dns-blocklists .",
   "homepage": "https://github.com/heidayu1/DNS",
   "license": "GPLv3",
   "version": "1.0.0.0",
@@ -9,7 +9,8 @@
       "name": "1Hosts Lite",
       "source": "https://badmojr.github.io/1Hosts/Lite/adblock.txt",
       "type": "adblock",
-      "inclusions": [".com^",".net^",".io^",".ru^",".cn^",".vn^"],
+      "inclusions_sources": ["./blocklist/inclusion.txt"],
+      "exclusions": [".de^",".nl^",".kr^",".br^",".au^",".fr^",".org^",".hu^",".no^",".ie^",".ca^",".se^",".it^",".fi^",".app^",".ai^",".dk^"],
       "transformations": [
         "RemoveComments",
         "Compress"
@@ -19,7 +20,8 @@
       "name": "HaGeZi's Pro Mini",
       "source": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.mini.txt",
       "type": "adblock",
-      "inclusions": [".com^",".net^",".io^",".ru^",".cn^",".vn^"],
+      "inclusions_sources": ["./blocklist/inclusion.txt"],
+      "exclusions": [".de^",".nl^",".kr^",".br^",".au^",".fr^",".org^",".hu^",".no^",".ie^",".ca^",".se^",".it^",".fi^",".app^",".ai^",".dk^"],
       "transformations": [
         "RemoveComments",
         "Compress"
@@ -29,7 +31,7 @@
       "name": "oisd small",
       "source": "https://small.oisd.nl/",
       "type": "adblock",
-      "inclusions": [".com^",".net^",".io^",".ru^",".cn^",".vn^"],
+      "inclusions": [".vn^"],
       "transformations": [
         "RemoveComments",
         "Compress"
