@@ -9,7 +9,6 @@
       "name": "1Hosts Lite",
       "source": "https://badmojr.github.io/1Hosts/Lite/adblock.txt",
       "type": "adblock",
-      "inclusions_sources": ["./blocklist/inclusion.txt"],
       "inclusions": [".com^",".net^",".io^",".ru^",".cn^",".vn^"],
       "transformations": [
         "RemoveComments",
@@ -20,7 +19,6 @@
       "name": "HaGeZi's Pro Mini",
       "source": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.mini.txt",
       "type": "adblock",
-      "inclusions_sources": ["./blocklist/inclusion.txt"],
       "inclusions": [".com^",".net^",".io^",".ru^",".cn^",".vn^"],
       "transformations": [
         "RemoveComments",
@@ -31,7 +29,6 @@
       "name": "oisd small",
       "source": "https://small.oisd.nl/",
       "type": "adblock",
-      "inclusions_sources": ["./blocklist/inclusion.txt"],
       "inclusions": [".com^",".net^",".io^",".ru^",".cn^",".vn^"],
       "transformations": [
         "RemoveComments",
