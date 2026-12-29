@@ -4,14 +4,18 @@
 ! Version: 1.0.0.0
 ! Homepage: https://github.com/heidayu1/DNS
 ! License: GPLv3
-! Last modified: 2026-12-29T12:01:44.636Z
+! Last modified: 2026-12-29T19:13:08.846Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
-! Rules count: 3884
+! Rules count: 3893
 !
 ||tagman.britishairways.com^
 ||ct.pinterest.com^
+||trk2.peatix.com^
+||kuronekoyamato.webcas.net^
+||ml7.baitoru.com^
+||auth.rainbet.com^
 ||evt.uchi.ru^
 ||px.washingtonpost.com^
 ||px.srvcs.tumblr.com^
@@ -1743,6 +1747,7 @@
 ||p.eneba.com^
 ||mon*.tiktokv.us^
 ||fpt.commerce.adobe.com^
+||adobecorp.data.adobedc.net^
 ||orderana*.spankbang.com^
 ||upsell.alphwidget.com^
 ||4hfvbao1ea.execute-api.ap-northeast-2.amazonaws.com^
@@ -3428,6 +3433,8 @@ dlsdk.appsflyer.com^
 ||websdk.appsflyer.com^
 ||sngmta.qq.com^
 ||relap.io^
+||event.ssp.taxssp.com^
+||tra-*.free-reels.com^
 ||evt.red-conversion.com^
 ||mkt.supercell.com^
 ||collector.snowplow.supercell.com^
@@ -3541,6 +3548,7 @@ dlsdk.appsflyer.com^
 ||tjinit-global-register.babybus.com^
 ||pangolin-sdk-toutiao-b.com^
 ||ulog*.gifshow.com^
+||hilton.data.adobedc.net^
 ||counters.booking.com^
 ||nr.bidderstack.com^
 ||stbid.ru^
@@ -3667,6 +3675,7 @@ dlsdk.appsflyer.com^
 ||report-stats.ad.jiguang.cn^
 ||config.jpush.cn^
 ||ab.servogram.io^
+||tagdelivery.mayoclinic.org.pc-mc.greylabeldelivery.com^
 ||maas-*.phunware.com^
 ||message-hub-svc.usw2.cordial.com^
 ||etl.tindersparks.com^

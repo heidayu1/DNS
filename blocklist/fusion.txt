@@ -4,11 +4,11 @@
 ! Version: 1.0.0.0
 ! Homepage: https://github.com/heidayu1/DNS
 ! License: GPLv3
-! Last modified: 2026-12-29T13:21:42.273Z
+! Last modified: 2026-12-29T19:13:07.052Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
-! Rules count: 37782
+! Rules count: 37803
 !
 ||0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn^
 ||0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn^
@@ -121,7 +121,6 @@
 ||7q1z79gxsi.global.ssl.fastly.net^
 ||860technologies.com^
 ||888media.net^
-||8c11ebd904100d.rogersmedia.com^
 ||8c56c86ead.com^
 ||901radius.net^
 ||99ad29e111.com^
@@ -4059,7 +4058,6 @@
 ||analytics.picsart.com^
 ||analytics.picsart.com.cdn.cloudflare.net^
 ||analytics.pinterest.com^
-||analytics.pixels.ai^
 ||analytics.pkb.io^
 ||analytics.pkshatech.com^
 ||analytics.placer.ai^
@@ -4141,7 +4139,6 @@
 ||analytics.ringostat.net^
 ||analytics.risk.lseg.com^
 ||analytics.roadwayai.com^
-||analytics.rogersmedia.com^
 ||analytics.rothys.com^
 ||analytics.rpctrk.com^
 ||analytics.rsc.org^
@@ -12490,6 +12487,7 @@
 ||js.emailable.com^
 ||js.flashyapp.com^
 ||js.g001.enterprise.ipost.com^
+||js.honeybadger.io^
 ||js.livehelper.com^
 ||jscdndel.com^
 ||jscloud.net^
@@ -14004,7 +14002,6 @@
 ||mbdippex.com^
 ||mbidadm.com^
 ||mbna.liveperson.net^
-||mbs.hao.360.cn^
 ||mbs.megaroticlive.com^
 ||mc-sentry.belka-games.com^
 ||mc.pirateship.com^
@@ -21832,7 +21829,6 @@
 ||ustatik.com^
 ||usug.baidu.com^
 ||usw-ops5x-sentry-gpuca-prd.teslafleet.akadns.net^
-||utilityx.rogersmedia.com^
 ||utils-marking-google-analytics.skyairline.com^
 ||utils.mediageneral.net^
 ||utiq-aws.net^
@@ -22929,6 +22925,7 @@
 ||c.mse.360.cn^
 ||agt.p.360.cn^
 ||crash.safe.360.cn^
+||hao.360.cn^
 ||msoftdl.360.cn^
 ||softdl4.360.cn^
 ||wan.360.cn^
@@ -23083,6 +23080,7 @@
 ||ad.adbkm.com^
 ||mobiledl.adboe.com^
 ||vloicxuv.addictivetips.com^
+||events.addsauce.com^
 ||matomo.addviseo.com^
 ||analytics.addviso.com^
 ||sentry.adelielinux.org^
@@ -23221,6 +23219,7 @@
 ||dgan-ads.aimatch.net^
 ||iprima-ia.aimatch.com^
 ||iprima-ia.aimatch.net^
+||kotsovolos-ads.aimatch.net^
 ||mafra-ads.aimatch.com^
 ||mafra-ads.aimatch.net^
 ||nova-ads.aimatch.com^
@@ -23365,6 +23364,7 @@
 ||analytics.altitude-dev.com^
 ||metrics.auth.altium.com^
 ||analytics.alvarezrosa.com^
+||stats.alvarum.com^
 ||analytics.alwayscybermonday.com^
 ||tracker.alwaysdata.com^
 ||analytics-m.alyac.com^
@@ -23740,6 +23740,7 @@
 ||414259695207-crash-report-service-crashes.s3.us-west-2.amazonaws.com^
 ||adsimg2021.s3.us-west-2.amazonaws.com^
 ||helium-mobile-prod-metrics.s3.us-west-2.amazonaws.com^
+||strib-advertising.s3.us-west-2.amazonaws.com^
 ||wyze-o-metrics-service-s3.s3.us-west-2.amazonaws.com^
 ||sentry.amazongames.com^
 ||f.ad.amberweather.com^
@@ -24380,6 +24381,7 @@
 ||adsdkpreprod.afd.azureedge.net^
 ||telemetry-cgfeavashnezgdat.a01.azurefd.net^
 ||matomo-prd-01-a9g4eefcanhudmbd.a02.azurefd.net^
+||metrics-h9hwc2bvbqbgaueg.a02.azurefd.net^
 ||afd-multicycle-matomo-fxfyf9cfbyhhfmfb.a03.azurefd.net^
 ||xis-plausible-ep-a5c7c8bhbncbb4g0.b01.azurefd.net^
 ||advertising-aem-prod-fphbd4cehfg5b9a4.b02.azurefd.net^
@@ -24680,6 +24682,7 @@
 ||corfu.blogvault.net^
 ||pixel.api.blokid.com^
 ||pixel.blokid.com^
+||log.bloodpressurepeek.com^
 ||log.bloodpressurestudio.com^
 ||log.bloodpressurewisdom.com^
 ||logs.igslb.bloomberg.com^
@@ -24993,10 +24996,15 @@
 ||api.cdn22.net^
 ||error.c.cdn77.org^
 ||1004489466.rsc.cdn77.org^
+||1108595013.rsc.cdn77.org^
+||1152394790.rsc.cdn77.org^
 ||1503693843.rsc.cdn77.org^
 ||1638939262.rsc.cdn77.org^
+||1672584054.rsc.cdn77.org^
 ||1727730397.rsc.cdn77.org^
 ||1797609688.rsc.cdn77.org^
+||1852405956.rsc.cdn77.org^
+||1871091069.rsc.cdn77.org^
 ||dizubagu.cdnfree.org^
 ||kalavaxo.cdnfree.org^
 ||qoxidica.cdnfree.org^
@@ -25805,7 +25813,6 @@
 ||adlog.com.com^
 ||ads.com.com^
 ||aegt.com.cn^
-||ai-youdao.com.cn^
 ||atmonline.com.vn^
 ||beautyhairvietnam.com.vn^
 ||binance.com.vn^
@@ -26341,6 +26348,7 @@
 ||metrics.dreamlight-labs.com^
 ||metrics-v2.dressmann.com^
 ||analytics.driesvannoten.com^
+||events.driffle.com^
 ||gtm.driffle.com^
 ||api.drift.com^
 ||events.drip-apex.com^
@@ -27465,6 +27473,7 @@
 ||data.grillrost.com^
 ||adserver.grobonet.com^
 ||metrics.grosbill.com^
+||events.rscomponents.groupbycloud.com^
 ||tracking.groupe-atlantic.com^
 ||stat-plausible.groupe-audeo.com^
 ||tracking.groupe-ldlc.com^
@@ -27782,6 +27791,7 @@
 ||analytics.homivy.net^
 ||ads.homuraentertainment.com^
 ||analytics.hondas.net^
+||stats.honeycomb.io^
 ||sentry.honeytoon.com^
 ||ads.honeywell.com^
 ||overseas01-client-report.honkaiimpact3.com^
@@ -28061,6 +28071,7 @@
 ||sentry-eu.iotomp.com^
 ||arabnewscom.ipage.com^
 ||stats.iplayerhd.com^
+||adizio-stable-europe-west4.pumpkin.uverse.iponweb.net^
 ||ads.ipowerweb.com^
 ||p0.ipstatp.com^
 ||static-s.iqiyi.com^
@@ -28292,6 +28303,7 @@
 ||analytics.kinodaran.com^
 ||ad4989.xcache.kinxcdn.com^
 ||ads.kinxxx.com^
+||stats.kioskoymas.com^
 ||analytics.kiosksatellite.com^
 ||plausible.kisspixel.ai^
 ||eloquatrack.kistler.com^
@@ -30060,6 +30072,7 @@
 ||app.partnerboost.com^
 ||h562.pasadenastarnews.com^
 ||pixels.pasilobus.com^
+||stats.passionclub.net^
 ||analytics.passivestaking.com^
 ||analytics.patchbee.io^
 ||analytics.path-decision.com^
@@ -30229,6 +30242,7 @@
 ||log.photorecoveryfilerestorer.com^
 ||log.photorecoverygrand.com^
 ||log.photorecoverynext.com^
+||log.photorecoverytrace.com^
 ||analytics.physgun.com^
 ||analytics.pi-apps.io^
 ||sgtm.pic-time.com^
@@ -31324,6 +31338,7 @@
 ||analytics.rpgtrader.com^
 ||sentry.rshbcloud.ru^
 ||metrics-flow.key.rt.ru^
+||ads-1sdbkb.rtb-ergadx.com^
 ||ads-jbi00h.rtb-tmadsrv.com^
 ||ads.rtbxrtb.com^
 ||analytics.rtcnow.com^
@@ -31990,6 +32005,7 @@
 ||stats.streetpress.com^
 ||analytics.streetsforall.org^
 ||uploads.strikinglycdn.com^
+||go.stripchatcam.com^
 ||errors.stripe.com^
 ||123p.stripehype.com^
 ||banksim-telemetry.strongbowgames.com^
@@ -32107,6 +32123,7 @@
 ||sgtm.talksport.com^
 ||analytics.tallink.com^
 ||metrics.tampabaywave.org^
+||stats.tanaleaks.com^
 ||sgtm.tandfonline.com^
 ||adserver.tandlpublications.com^
 ||stats-api-we-01.tange365.com^
@@ -32152,6 +32169,7 @@
 ||sage-collector.tbank-online.com^
 ||clients.tbo.com^
 ||analytics.tbr.io^
+||logger.tbs-dmp.com^
 ||v1-analytics.prod.nmrih2.tbsgameservices.io^
 ||analytics.tbsnews.net^
 ||analytics.tcgcollector.com^
@@ -32235,6 +32253,7 @@
 ||ads.the-tls.com^
 ||analytics.the-ultimate-piano.com^
 ||counter.theads.io^
+||js.theads.io^
 ||ads.theaevon.com^
 ||adserve.thearabianpost.com^
 ||ads.thebangkokinsight.com^
@@ -32599,6 +32618,7 @@
 ||api.trygravity.ai^
 ||analytics.tryp.com^
 ||m.tsgyg.cn^
+||tsms-ad.tsms.com^
 ||analytics.tsoftapps.com^
 ||ad.ttdcdn.org^
 ||bid-openpath.ttdcdn.org^
@@ -33669,7 +33689,6 @@
 ||3gviettel.vn^
 ||3t4j5adg9x.com^
 ||40017.cn^
-||49ioqq6kt.com^
 ||4ad9bqnjb.com^
 ||4cinsights.com^
 ||4d0m.cn^
@@ -34635,6 +34654,7 @@
 ||aucdn.net^
 ||auctionads.com^
 ||auctionads.net^
+||audax-capitalsoftware.com^
 ||audicontadores.com^
 ||audienceinsights.com^
 ||audienceinsights.net^
@@ -34906,6 +34926,7 @@
 ||capablebranch.com^
 ||capcap621.cn^
 ||capitalandprojects.com^
+||capitalbridgeservices.net^
 ||capitalhospitals.org^
 ||capitavia.net^
 ||cappushino.com^
@@ -35896,6 +35917,7 @@
 ||hatitex.vn^
 ||havamedia.net^
 ||hawkanalytics.com^
+||hazine-trade.com^
 ||hbzhenquan.cn^
 ||hc-happycasting.com^
 ||hdrhsy.cn^
@@ -35946,7 +35968,6 @@
 ||hobohutradio.com^
 ||hodlchip.com^
 ||holladata.com^
-||honeybadger.io^
 ||hooliganmedia.com^
 ||hooligapps.com^
 ||hopdata.com^
@@ -36102,7 +36123,6 @@
 ||intidayads.com^
 ||invisibleip.com^
 ||invocacdn.com^
-||io-login.com^
 ||iotechnologies.com^
 ||iowautotrading.com^
 ||ip1398.com^
@@ -36475,7 +36495,6 @@
 ||masqueradeegoismcurtain.com^
 ||masszip.com^
 ||masterstipsoncovid-19.com^
-||matadorbet1476.com^
 ||mathilde-ads.com^
 ||matrixclient.org^
 ||mawercapital.com^
@@ -36810,6 +36829,7 @@
 ||pipsgain.com^
 ||pixel-img.com^
 ||pixelmoonstudio.com^
+||pixels.ai^
 ||pixelscast.com^
 ||pixelunion.net^
 ||pizhmagod.org^
@@ -36987,6 +37007,7 @@
 ||rocketserver.net^
 ||rockspreading.com^
 ||rocoads.com^
+||rogersmedia.com^
 ||rogerssportsandmedia.com^
 ||roimediaconsultants.com^
 ||romsns.com^

@@ -4,11 +4,11 @@
 ! Version: 1.0.0.0
 ! Homepage: https://github.com/heidayu1/DNS
 ! License: GPLv3
-! Last modified: 2026-12-29T12:01:46.557Z
+! Last modified: 2026-12-29T19:13:10.671Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
-! Rules count: 6209
+! Rules count: 6153
 !
 ||supportmetrics.apple.com^
 ||adservice.google.ca^
@@ -303,7 +303,6 @@
 ||log.nexgen.neustar.biz^
 ||ns-cdn.neustar.biz^
 ||wpm.neustar.biz^
-||adsrvr.org^
 ||cxense.com^
 ||onscroll.com^
 ||zcoup.com^
@@ -420,7 +419,6 @@
 ||rts.doublepimp.com^
 ||www.doublepimp.com^
 ||o333o.com^
-||adoptimize.info^
 ||adap.tv^
 ||simpli.fi^
 ||alphonso.tv^
@@ -539,7 +537,6 @@
 ||t.clicktale.net^
 ||www.clicktale.net^
 ||rtmark.net^
-||adxxx.info^
 ||matomo.cloud^
 ||ibillboard.com^
 ||popclck.org^
@@ -1201,12 +1198,8 @@
 ||tr.snapchat.com^
 ||tr6.snapchat.com^
 ||drfdisvc.walmart.com^
-||2468.go2cloud.org^
 ||bigbangads.go2cloud.org^
-||bvoffers-elb.go2cloud.org^
 ||directoffers.go2cloud.org^
-||tabmo2018.go2cloud.org^
-||tapjoy.go2cloud.org^
 ||site24x7rum.eu^
 ||rpdn.relateddigital.com^
 ||wps.relateddigital.com^
@@ -1353,6 +1346,7 @@
 ||unibots.in^
 ||abtasty.com^
 ||hubvisor.io^
+||edge.adobedc.net^
 ||omtrdc.net^
 ||2o7.net^
 ||ccpa.psg.nexstardigital.net^
@@ -1438,8 +1432,6 @@
 ||ads.livetv806.me^
 ||company-target.com^
 ||antillephone.com^
-||intake-analytics.wikimedia.org^
-||intake-logging.wikimedia.org^
 ||xmlrtb.com^
 ||tagcommander.com^
 ||lr-in-prod.com^
@@ -1601,8 +1593,6 @@
 ||linksprf.com^
 ||aso1.net^
 ||daly2024.com^
-||ads-img.mozilla.org^
-||ads.mozilla.org^
 ||incoming.telemetry.mozilla.org^
 ||rtbhouse.com^
 ||prod.uidapi.com^
@@ -1742,7 +1732,6 @@
 ||widget.chat.zalo.me^
 ||api.widget.zalo.me^
 ||page.widget.zalo.me^
-||stats.lab.zalo.ai^
 ||log.zalo.video^
 ||px.za.zaloapp.com^
 ||stats.dev.zaloapp.com^
@@ -1834,13 +1823,6 @@
 ||cdp.asia^
 ||tpmedia.online^
 ||onmarketer.net^
-||ads-thanhnien-vn.cdn.ampproject.org^
-||anymind360-com.cdn.ampproject.org^
-||cdn-bongdadem-net.cdn.ampproject.org^
-||log-vietnamplus-vn.cdn.ampproject.org^
-||sbbanner-com.cdn.ampproject.org^
-||static-addtoany-com.cdn.ampproject.org^
-||v9banners-com.cdn.ampproject.org^
 ||adscare.myad.vn^
 ||cdn.myad.vn^
 ||dmp.myad.vn^
@@ -1919,7 +1901,6 @@
 ||adop.asia^
 ||service.adlinknetwork.vn^
 ||syndication.adlinknetwork.vn^
-||api.moneyoyo.org^
 ||feed.moneyoyo.org^
 ||sdk.moneyoyo.com^
 ||engagelab.cc^
@@ -1947,7 +1928,6 @@
 ||ads.vietbao.vn^
 ||ads.xemphimso.com^
 ||ads1.careerbuilder.vn^
-||adtima.org^
 ||adv.autosurf.vn^
 ||adv.baovemoitruong.org.vn^
 ||adx.hoanggia.net.vn^
@@ -2018,7 +1998,6 @@
 ||clientinfo.phimmoizz.net^
 ||counter.ntdvn.com^
 ||ema.hostvn.net^
-||event.filum.ai^
 ||event.headlines.pw^
 ||fa.fpt.shop^
 ||file-subiz.com^
@@ -2032,7 +2011,6 @@
 ||log.daibieunhandan.vn^
 ||log.daidoanket.vn^
 ||log.kaka.me^
-||log.lichviet.org^
 ||log.smoney.vn^
 ||log.tapchimattran.vn^
 ||log.tapchitaichinh.vn^
@@ -2096,7 +2074,6 @@
 ||11ssq.com^
 ||12ezo5v60.com^
 ||14i8trbbx4.com^
-||152media.info^
 ||17mmc5g1n.com^
 ||1asb.com^
 ||1slms.com^
@@ -2193,7 +2170,6 @@
 ||ad-pay.de^
 ||ad-server.eu^
 ||ad-server.gulasidorna.se^
-||ad-static.qanda.ai^
 ||ad.aboutwebservices.com^
 ||ad.adpon.jp^
 ||ad.api.3g.tudou.com^
@@ -2222,7 +2198,6 @@
 ||ad.tv2.no^
 ||ad.twinrdengine.com^
 ||ad.wz.cz^
-||ad1.emule-project.org^
 ||ad1.kde.cz^
 ||ad2.iinfo.cz^
 ||ad2.lupa.cz^
@@ -2259,7 +2234,6 @@
 ||adpepper.dk^
 ||adpepper.nl^
 ||adplxmd.com^
-||adpost.org^
 ||adprojekt.pl^
 ||adpxl.co^
 ||adrastos-eli.com^
@@ -2280,7 +2254,6 @@
 ||ads.adultfriendfinder.com^
 ||ads.adverline.com^
 ||ads.affiliates.match.com^
-||ads.allizom.org^
 ||ads.alt.com^
 ||ads.apn.co.nz^
 ||ads.appsgeyser.com^
@@ -2305,7 +2278,6 @@
 ||ads.guru3d.com^
 ||ads.harvard.edu^
 ||ads.hbv.de^
-||ads.heartlight.org^
 ||ads.ibest.com.br^
 ||ads.ibryte.com^
 ||ads.infi.net^
@@ -2353,17 +2325,14 @@
 ||ads.watson.ch^
 ||ads.weather.ca^
 ||ads.web.de^
-||ads.webmasterpoint.org^
 ||ads.wedodemos.com^
 ||ads.wiezoekje.nl^
 ||ads.wwe.biz^
-||ads.x-cdn.org^
 ||ads.xtra.co.nz^
 ||ads.yldmgrimg.net^
 ||ads.zorvec.name^
 ||ads.zorvec.top^
 ||ads1.mediacapital.pt^
-||ads1.opensubtitles.org^
 ||ads2.brazzers.com^
 ||ads2.xnet.cz^
 ||ads2004.treiberupdate.de^
@@ -2397,11 +2366,8 @@
 ||adspot.co^
 ||adstat.4u.pl^
 ||adsterra.rocks^
-||adsystem.simplemachines.org^
-||adtarget.org^
 ||adtech.de^
 ||adtiger.de^
-||adtrace.org^
 ||adtracker.site^
 ||adtrading.de^
 ||adultmoda.com^
@@ -2428,7 +2394,6 @@
 ||adx-asia.aarki.net^
 ||adx.aarki.net^
 ||adx.cda.pl^
-||adxbid.info^
 ||adyieldoptimizer.com^
 ||adz2you.net^
 ||aeffe3nhrua5hua.com^
@@ -2863,8 +2828,6 @@
 ||cdn.qgr.ph^
 ||cdn.uponelectabuzzor.club^
 ||cdn.watchingthat.net^
-||cdnads.geeksforgeeks.org^
-||cdnondemand.org^
 ||celltick.com^
 ||cestibegster.com^
 ||cetrk.com^
@@ -3067,7 +3030,6 @@
 ||d3j8pfor58pj90.cloudfront.net^
 ||d3jqverr.pro^
 ||dabzkorak.in^
-||dadgah.org^
 ||daejyre.com^
 ||dakic-ia-300.com^
 ||daleelerah.info^
@@ -3705,7 +3667,6 @@
 ||karnslawfirm.com^
 ||kathyinformationwhether.com^
 ||kdm8.com^
-||ketchapp.org^
 ||kgdvs9ov3l2aasw4nuts.com^
 ||kgfjrb711.com^
 ||kighoadouk.net^
@@ -4102,7 +4063,6 @@
 ||openad.tf1.fr^
 ||openclick.com^
 ||openmarket.com^
-||openvideoads.org^
 ||openx.angelsgroup.org.uk^
 ||ophoacit.com^
 ||opienetwork.com^
@@ -4196,7 +4156,6 @@
 ||peltmalecheering.com^
 ||pennilesscomingall.com^
 ||pennyweb.com^
-||peoriacommunityagainstviolence.org^
 ||pepperjamnetwork.com^
 ||peppy2lon1g1stalk.com^
 ||percentmobile.com^
@@ -4265,10 +4224,8 @@
 ||potenza.cz^
 ||pothutepu.com^
 ||potsaglu.net^
-||powerad.ai^
 ||pr-star.de^
 ||praght.tech^
-||prchecker.info^
 ||pre.glotgrx.com^
 ||prebid.trustedstack.com^
 ||precisioncounter.com^
@@ -5248,8 +5205,6 @@
 ||analytics-staging.ahrefs.dev^
 ||analytics.ahrefs.dev^
 ||analytics.alright.network^
-||analytics.archive.org^
-||analytics.bitrix.info^
 ||analytics.cdn.live^
 ||analytics.consolewebgear.fr^
 ||analytics.digitaldudes.nl^
@@ -5334,7 +5289,6 @@
 ||dm.toutiao.com^
 ||dmtgo.upc.biz^
 ||dmxleo.com^
-||do-not-tracker.org^
 ||down.nishuoa.com^
 ||dynatrace.com^
 ||e.viously.com^
@@ -5362,7 +5316,6 @@
 ||geoplugin.net^
 ||getexceptional.com^
 ||getsitecontrol.com^
-||getstats.org^
 ||giraff.io^
 ||global.ketchcdn.com^
 ||globalwebindex.net^
@@ -5434,7 +5387,6 @@
 ||masasaudi.com^
 ||matomo.openstreetmap.org^
 ||mautic.bdev.co.th^
-||mdstats.info^
 ||measure.admiralmarkets.com^
 ||metric.picodi.com^
 ||metricfast.com^
@@ -5561,14 +5513,11 @@
 ||static.intentarget.com^
 ||static.leaddyno.com^
 ||static.site24x7rum.com^
-||statistik.changing-cities.org^
 ||stats.apester.com^
-||stats.avaaz.org^
 ||stats.bannernow.com^
 ||stats.betradar.com^
 ||stats.ccleanerbrowser.com^
 ||stats.searchftps.net^
-||stats.ultraffic.info^
 ||stats.xtb.com^
 ||stats.xtraffic.xyz^
 ||stats.zotabox.com^
@@ -5586,7 +5535,6 @@
 ||t.freelancer.com^
 ||tag.imagino.com^
 ||tag.wknd.ai^
-||tagdelivery.mayoclinic.org^
 ||tagger.ope.scmp.com^
 ||tagmanager.alright.network^
 ||tamgrt.com^
@@ -5617,7 +5565,6 @@
 ||tracker.personizely.net^
 ||tracker.stats.in.th^
 ||tracker.toolpg.com^
-||trackersimulator.org^
 ||tracking-server-prod-1.zenmxapps.com^
 ||tracking.aws.judge.me^
 ||tracking.hubspot.com^
@@ -5650,7 +5597,6 @@
 ||wa.metro.co.uk^
 ||wct-2.com^
 ||web-t.9gag.com^
-||webmetrics.mayoclinic.org^
 ||weborama.net^
 ||webtrekk.net^
 ||widget.manychat.com^
@@ -5994,7 +5940,6 @@
 ||nspmotion.com^
 ||ad1.on.cc^
 ||media-b.jp^
-||advancets.org^
 ||kibirata.ru^
 ||m1-shop.ru^
 ||salesdoubler.com.ua^
@@ -6202,7 +6147,6 @@
 ||578756.gameloft.com^
 ||adsrocket.net^
 ||clickfuse.com^
-||4chan-ads.org^
 ||clickmngr.com^
 ||cloudads-a.akamaihd.net^
 ||clk1004.com^
