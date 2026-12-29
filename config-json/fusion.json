@@ -10,6 +10,7 @@
       "source": "https://badmojr.github.io/1Hosts/Lite/adblock.txt",
       "type": "adblock",
       "inclusions_sources": ["./blocklist/inclusion.txt"],
+      "exclusions": ["adobedc.net^","omtrdc.net","2o7.net","demdex.net","greylabeldelivery.com"],
       "transformations": [
         "RemoveComments",
         "Compress"
@@ -20,6 +21,7 @@
       "source": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.mini.txt",
       "type": "adblock",
       "inclusions_sources": ["./blocklist/inclusion.txt"],
+      "exclusions": ["adobedc.net^","omtrdc.net","2o7.net","demdex.net","greylabeldelivery.com"],
       "transformations": [
         "RemoveComments",
         "Compress"
@@ -45,5 +47,5 @@
     "InsertFinalNewLine",
     "RemoveEmptyLines"
   ],
-  "inclusions": [".com^",".net^",".io^",".cn^",".ru^",".us^",".vn^"]
+  "inclusions": [".com^",".net^",".io^",".cn^",".ru^",".us^",".vn^",".info^",".org^",".ai^"]
 }
