@@ -4,11 +4,11 @@
 ! Version: 1.0.0.0
 ! Homepage: https://github.com/heidayu1/DNS
 ! License: GPLv3
-! Last modified: 2026-12-29T19:13:10.671Z
+! Last modified: 2026-12-30T17:39:35.335Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
-! Rules count: 6153
+! Rules count: 6124
 !
 ||supportmetrics.apple.com^
 ||adservice.google.ca^
@@ -44,15 +44,10 @@
 ||watson.telemetry.microsoft.com^
 ||wes.df.telemetry.microsoft.com^
 ||atdmt.com^
-||adevents.msn.com^
-||analytics.msn.com^
-||analytics.msnbc.msn.com^
 ||browser.events.data.msn.com^
-||adsyndication.msn.com^
 ||blu.mobileads.msn.com^
 ||col.mobileads.msn.com^
 ||dub.mobileads.msn.com^
-||r.msn.com^
 ||ads.amazon.dev^
 ||advertising.amazon.dev^
 ||bdtelemetry.amazon^
@@ -190,7 +185,6 @@
 ||abtest.mistat.xiaomi.com^
 ||sa.api.intl.miui.com^
 ||log.avlyun.sec.intl.miui.com^
-||geofence.sys.miui.com^
 ||rayjump.com^
 ||a4.tl^
 ||aatkit.com^
@@ -722,7 +716,6 @@
 ||vlitag.com^
 ||bumlam.com^
 ||marfeel.com^
-||jads.co^
 ||auxml.com^
 ||imstks.com^
 ||iad-01.braze.com^
@@ -1121,6 +1114,8 @@
 ||imrworldwide.com^
 ||rezync.com^
 ||p-n.io^
+||log.optimizely.com^
+||logx.optimizely.com^
 ||collect.data.tm-awx.com^
 ||felix.data.tm-awx.com^
 ||tapdb.com^
@@ -1223,7 +1218,6 @@
 ||e-planning.net^
 ||pubfuture.com^
 ||stats.paypal.com^
-||clickcdn.co^
 ||call.inforsea.com^
 ||pixel.inforsea.com^
 ||api.sail-personalize.com^
@@ -1545,7 +1539,6 @@
 ||brdtnet.com^
 ||luminati.io^
 ||events.api.secureserver.net^
-||adnz.co^
 ||lfeeder.com^
 ||analytics.m7g.twitch.tv^
 ||edge.ads.twitch.tv^
@@ -1553,7 +1546,6 @@
 ||sync.quantumdex.io^
 ||useast.quantumdex.io^
 ||mobilefuse.com^
-||ads-api.videy.co^
 ||ads.videy.co^
 ||ads2.videy.co^
 ||ads3.videy.co^
@@ -1719,19 +1711,9 @@
 ||log.news.zing.vn^
 ||zlog.mp3.zing.vn^
 ||zlog.zingmp3.vn^
-||ads-platform.zalo.me^
-||ads.platform.zalo.me^
-||button-call.zalo.me^
-||button-follow.zalo.me^
 ||button-share.zalo.me^
-||groupstats.event.zalo.me^
 ||px.za.zalo.me^
 ||stats.hc.score.dmp.zalo.me^
-||ads.zalo.me^
-||groupstats.chat.zalo.me^
-||widget.chat.zalo.me^
-||api.widget.zalo.me^
-||page.widget.zalo.me^
 ||log.zalo.video^
 ||px.za.zaloapp.com^
 ||stats.dev.zaloapp.com^
@@ -2027,7 +2009,6 @@
 ||nstat.headlines.pw^
 ||optimize.ulinq.asia^
 ||optimize.urekamedia.com^
-||production-tracking.riviu.co^
 ||px.saostar.vn^
 ||report.mediahub.vn^
 ||report2.mediahub.vn^
@@ -2235,7 +2216,6 @@
 ||adpepper.nl^
 ||adplxmd.com^
 ||adprojekt.pl^
-||adpxl.co^
 ||adrastos-eli.com^
 ||adready.vip^
 ||adrecreate.com^
@@ -2276,7 +2256,6 @@
 ||ads.guardian.co.uk^
 ||ads.guardianunlimited.co.uk^
 ||ads.guru3d.com^
-||ads.harvard.edu^
 ||ads.hbv.de^
 ||ads.ibest.com.br^
 ||ads.ibryte.com^
@@ -2312,7 +2291,6 @@
 ||ads.recoletos.es^
 ||ads.redlightcenter.com^
 ||ads.rekmob.com^
-||ads.scored.co^
 ||ads.seniorfriendfinder.com^
 ||ads.shopstyle.com^
 ||ads.sift.co.uk^
@@ -2363,7 +2341,6 @@
 ||adsmind.gdtimg.com^
 ||adsolut.in^
 ||adsponse.de^
-||adspot.co^
 ||adstat.4u.pl^
 ||adsterra.rocks^
 ||adtech.de^
@@ -3961,7 +3938,6 @@
 ||newnet.qsrch.com^
 ||newnudecash.com^
 ||newopenx.detik.com^
-||news-headlines.co^
 ||newsfrompluto.com^
 ||newsunads.com^
 ||newt1.adultadworld.com^
@@ -5218,7 +5194,6 @@
 ||analytics.newscred.com^
 ||analytics.pangle-ads.com^
 ||analytics.phando.com^
-||analytics.pixels.ai^
 ||analytics.plex.tv^
 ||analytics.scalemonk.com^
 ||analytics.sejda.com^
@@ -5642,7 +5617,6 @@
 ||bom.baomoi.com^
 ||pub2srv.com^
 ||qc.yan.vn^
-||appclick.co^
 ||az361816.vo.msecnd.net^
 ||adchoice.com.vn^
 ||rtb.adcel.co^
@@ -5818,8 +5792,6 @@
 ||gdeslon.ru^
 ||mixi.co.jp^
 ||ads1.jp.msn.com^
-||advertising.jp.msn.com^
-||utm.sankei.jp.msn.com^
 ||inmobi-jp.com^
 ||listing.yahoo.co.jp^
 ||bc.geocities.yahoo.co.jp^
@@ -6054,7 +6026,6 @@
 ||fancrew.jp^
 ||affiliate.fc2.com^
 ||rad.msn.com^
-||stjjp.msn.com^
 ||smart-c.jp^
 ||logly.co.jp^
 ||newzia.jp^

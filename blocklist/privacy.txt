@@ -4,11 +4,11 @@
 ! Version: 1.0.0.0
 ! Homepage: https://github.com/heidayu1/DNS
 ! License: GPLv3
-! Last modified: 2026-12-29T19:13:08.846Z
+! Last modified: 2026-12-30T17:39:33.414Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
-! Rules count: 3893
+! Rules count: 3887
 !
 ||tagman.britishairways.com^
 ||ct.pinterest.com^
@@ -1700,7 +1700,6 @@
 ||ams-beacons.xumo.com^
 ||rtb-trk4.linkedin.com^
 ||rtb-us-east.linkedin.com^
-||telemetry.microsoft.us^
 ||fingerprint.incodesmile.com^
 ||stats.renet.io^
 ||d.nordvpn.com^
@@ -1731,8 +1730,6 @@
 ||coll.lovense.com^
 ||bilog.lovense-api.com^
 ||tms.hft.everyplate.com^
-||log1.wanmei.com^
-||log2.wanmei.com^
 ||iot.skywayplatform.com^
 ||rcu.skywayplatform.com^
 ||tad.tygem.com^
@@ -2287,7 +2284,6 @@ prd.api.bleacherreport.com^
 ||analytics.hashnode.com^
 ||analytics.livestream.com^
 ||analytics.marquiz.ru^
-||analytics.msnbc.msn.com^
 ||analytics.ooyala.com^
 ||analytics.rotapost.ru^
 ||analytics.sgnapps.com^
@@ -3513,8 +3509,6 @@ dlsdk.appsflyer.com^
 ||census-app.scorecardresearch.com^
 ||mob2.musicgostudio.com^
 ||tc.mnbvcxzq.com^
-||qmds-dev-samsung.com^
-||analytics-stg.samsungknox.com^
 ||attr-logs.*.amazonaws.com^
 ||event.*.karrotmarket.com^
 ||dfe.mic.mob.com^
