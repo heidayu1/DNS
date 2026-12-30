@@ -4,11 +4,11 @@
 ! Version: 1.0.0.0
 ! Homepage: https://github.com/heidayu1/DNS
 ! License: GPLv3
-! Last modified: 2026-12-30T17:39:31.715Z
+! Last modified: 2026-12-30T18:04:02.010Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
-! Rules count: 38395
+! Rules count: 38399
 !
 ||0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn^
 ||0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn^
@@ -33355,6 +33355,8 @@
 ||analytics.via-now.com^
 ||analytics.viacampesina.org^
 ||beacon.viafoura.io^
+||i.viafoura.co^
+||notifications.viafoura.co^
 ||realtimeeventfeeds.viafoura.co^
 ||sentry.viajesparati.com^
 ||advertising.viasat.com^
@@ -38063,6 +38065,7 @@
 ||vercel-analytics.com^
 ||vespymedia.com^
 ||vettadoromarkets.com^
+||viafoura.com^
 ||videocdnmetrika31.com^
 ||videocdnmetrika65.com^
 ||videocdnmetrika70.com^
@@ -38391,10 +38394,11 @@
 ||yamaexchange.com^
 ||jcqc.flagrandebit.com^
 ||api.onesignal.com^
+||cdn.announcekit.app^
+||t.announcekit.app^
 ||announcekit.co^
 ||cdn.viafoura.net^
 ||livecomments.viafoura.co^
-||notifications.viafoura.co^
 ||tyrion.viafoura.co^
 ||js.datadome.co^
 ||consent.cookiebot.com-v2.edgekey.net^
