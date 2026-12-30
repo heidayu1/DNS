@@ -10,7 +10,7 @@
       "source": "https://badmojr.github.io/1Hosts/Lite/adblock.txt",
       "type": "adblock",
       "inclusions_sources": ["./data/inclusion.txt"],
-      "exclusions": ["adobedc.net^","omtrdc.net","2o7.net","demdex.net","greylabeldelivery.com","optimizely.com"],
+      "exclusions": ["adobedc.net^","omtrdc.net","2o7.net","demdex.net","greylabeldelivery.com","optimizely.com",".app^"],
       "transformations": [
         "RemoveComments",
         "Compress"
@@ -21,7 +21,7 @@
       "source": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.mini.txt",
       "type": "adblock",
       "inclusions_sources": ["./data/inclusion.txt"],
-      "exclusions": ["adobedc.net^","omtrdc.net","2o7.net","demdex.net","greylabeldelivery.com","optimizely.com"],
+      "exclusions": ["adobedc.net^","omtrdc.net","2o7.net","demdex.net","greylabeldelivery.com","optimizely.com",".app^"],
       "transformations": [
         "RemoveComments",
         "Compress"
@@ -55,5 +55,7 @@
     "InsertFinalNewLine",
     "RemoveEmptyLines"
   ],
-  "inclusions": [".com^",".net^",".io^",".cn^",".ru^",".us^",".vn^",".info^",".org^",".ai^",".co^",".edu^",".zalo.me^"]
+  "inclusions": [".com^",".net^",".info^",".org^",
+                 ".ru^",".us^",".vn^",".io^",".cn^",
+                 ".ai^",".co^",".edu^",".app^",".zalo.me^"]
 }
