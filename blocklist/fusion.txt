@@ -4,11 +4,11 @@
 ! Version: 1.0.0.0
 ! Homepage: https://github.com/heidayu1/DNS
 ! License: GPLv3
-! Last modified: 2026-12-30T18:04:02.010Z
+! Last modified: 2026-12-31T17:39:52.579Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
-! Rules count: 38399
+! Rules count: 38413
 !
 ||0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn^
 ||0002-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn^
@@ -122,6 +122,7 @@
 ||7q1z79gxsi.global.ssl.fastly.net^
 ||860technologies.com^
 ||888media.net^
+||8c11ebd904100d.rogersmedia.com^
 ||8c56c86ead.com^
 ||901radius.net^
 ||99ad29e111.com^
@@ -4107,7 +4108,6 @@
 ||analytics.picsart.com^
 ||analytics.picsart.com.cdn.cloudflare.net^
 ||analytics.pinterest.com^
-||analytics.pixels.ai^
 ||analytics.pkb.io^
 ||analytics.pkshatech.com^
 ||analytics.placer.ai^
@@ -4190,6 +4190,7 @@
 ||analytics.ringostat.net^
 ||analytics.risk.lseg.com^
 ||analytics.roadwayai.com^
+||analytics.rogersmedia.com^
 ||analytics.rothys.com^
 ||analytics.rpctrk.com^
 ||analytics.rsc.org^
@@ -12621,6 +12622,7 @@
 ||js.emailable.com^
 ||js.flashyapp.com^
 ||js.g001.enterprise.ipost.com^
+||js.honeybadger.io^
 ||js.livehelper.com^
 ||jscdndel.com^
 ||jscloud.net^
@@ -14147,7 +14149,6 @@
 ||mbdippex.com^
 ||mbidadm.com^
 ||mbna.liveperson.net^
-||mbs.hao.360.cn^
 ||mbs.megaroticlive.com^
 ||mc-sentry.belka-games.com^
 ||mc.pirateship.com^
@@ -22049,6 +22050,7 @@
 ||ustatik.com^
 ||usug.baidu.com^
 ||usw-ops5x-sentry-gpuca-prd.teslafleet.akadns.net^
+||utilityx.rogersmedia.com^
 ||utils-marking-google-analytics.skyairline.com^
 ||utils.mediageneral.net^
 ||utiq-aws.net^
@@ -23154,6 +23156,7 @@
 ||c.mse.360.cn^
 ||agt.p.360.cn^
 ||crash.safe.360.cn^
+||hao.360.cn^
 ||msoftdl.360.cn^
 ||softdl4.360.cn^
 ||wan.360.cn^
@@ -27958,7 +27961,6 @@
 ||alkalimetricsink-pa.clients6.google.com^
 ||analyticssuitefrontend-pa.clients6.google.com^
 ||appsgrowthpromo-pa.clients6.google.com^
-||feedback-pa.clients6.google.com^
 ||adwords.l.google.com^
 ||pagead.l.google.com^
 ||partnerad.l.google.com^
@@ -28584,6 +28586,7 @@
 ||sentry.tools.infra-socotec.net^
 ||analytics.inibuilds.com^
 ||metrics.speedtest.init7.net^
+||event.bblmw.cn.a1.initpp.com^
 ||analytics.inkscope.org^
 ||ad.inkworldmagazine.com^
 ||metrics.inmac-wstore.com^
@@ -29043,6 +29046,7 @@
 ||analytics.lbry.com^
 ||sentry-static.lc-api.net^
 ||ssgtm.lcpdfr.com^
+||monitor.lcsc.com^
 ||static.lcwaikiki.com^
 ||streamapi.lcwaikiki.com^
 ||metric.ldsglbcpr.com^
@@ -29249,6 +29253,7 @@
 ||ads.livetv-bg2.com^
 ||ads.livetv-de2.com^
 ||ads.livetv-ua.com^
+||stats.livezhat.com^
 ||metrics.llmbase.ai^
 ||plausible.lobehub-inc.cn^
 ||analytics.locaboo.com^
@@ -30207,6 +30212,7 @@
 ||metrics.prod-v2.novakidschool.com^
 ||log.novaqa.io^
 ||analytics.novasis.com^
+||log5-applog-lf.novelfm.com^
 ||log5-applog-lq.novelfm.com^
 ||ads.novelvio.com^
 ||adserver10.novobanner.com^
@@ -31469,6 +31475,7 @@
 ||ads.redmangoanalytics.com^
 ||otel.cloud.redocly.com^
 ||sgtm.nl.reeceaustralia.com^
+||collector.production.reelevant.io^
 ||metrics.reels-tv.com^
 ||analytics.refinedbiolabs.com^
 ||telemetry.refluenced.com^
@@ -32509,6 +32516,7 @@
 ||analytics.survivalservers.com^
 ||analytics.survivorsbenefits.com^
 ||sentry-relay-production.sweedpos.com^
+||ads.swftbid.com^
 ||metrics.swiatdomu.com^
 ||clw-stat01.swindi.net^
 ||piwik.swipejobs.com^
@@ -32987,6 +32995,7 @@
 ||dsp-ad-cache-tm.trafficmanager.net^
 ||hk-tracker.trafficmanager.net^
 ||ism-telemetry.trafficmanager.net^
+||measure.trafficmanager.net^
 ||nextbank-sentry.trafficmanager.net^
 ||office-events-data.trafficmanager.net^
 ||sentry-monitoring.trafficmanager.net^
@@ -33251,6 +33260,7 @@
 ||stats.usefomo.com^
 ||api.useinsider.com^
 ||shopify-pixel.useinsider.com^
+||stats.usenetreviewz.com^
 ||sgtm.usereserva.com^
 ||api.userleap.com^
 ||audex.userreport.com^
@@ -34046,6 +34056,7 @@
 ||analytics.yogamehome.org^
 ||metric.yogio.net^
 ||analytics.yoosee.com^
+||ad.yoruchannel.net^
 ||gtm.you.com^
 ||sgtm.youdge.com^
 ||log.yougameover.com^
@@ -35240,6 +35251,7 @@
 ||aurescadrachen.com^
 ||aureviatradex.com^
 ||auronstexapp.com^
+||aurum-capital.org^
 ||aurumcapital-ai.com^
 ||autenticacao-imediata.com^
 ||autobodiparts.com^
@@ -36545,7 +36557,6 @@
 ||hobohutradio.com^
 ||hodlchip.com^
 ||holladata.com^
-||honeybadger.io^
 ||hooliganmedia.com^
 ||hooligapps.com^
 ||hopdata.com^
@@ -36682,6 +36693,7 @@
 ||instagramez.com^
 ||instagramhack.com^
 ||install-apps.com^
+||instantai-app.com^
 ||instantmadness.com^
 ||instartlogic.com^
 ||insteadempty.com^
@@ -37312,6 +37324,7 @@
 ||okvipbacklink.com^
 ||olivedrawer.com^
 ||oltcapitolux-ai.net^
+||one-app-digitalservice.com^
 ||one97adworks.com^
 ||onetwotrade.com^
 ||ongoingpipals.com^
@@ -37356,6 +37369,7 @@
 ||padsanz.com^
 ||padsdel.com^
 ||padstm.com^
+||pagedecipient.org^
 ||pairingmailmail.com^
 ||pairnavipairnavi.com^
 ||paletteadulatory.com^
@@ -37406,6 +37420,7 @@
 ||pipsgain.com^
 ||pixel-img.com^
 ||pixelmoonstudio.com^
+||pixels.ai^
 ||pixelscast.com^
 ||pixelunion.net^
 ||pizhmagod.org^
@@ -37585,7 +37600,6 @@
 ||rocketserver.net^
 ||rockspreading.com^
 ||rocoads.com^
-||rogersmedia.com^
 ||rogerssportsandmedia.com^
 ||roiads.co^
 ||roimediaconsultants.com^
@@ -38029,7 +38043,6 @@
 ||upload4earn.org^
 ||uppyads.com^
 ||uqcdn-ad.com^
-||urdpzhty.info^
 ||url1.io^
 ||urlca.com^
 ||urli.info^
@@ -38224,6 +38237,7 @@
 ||zapadserver1.com^
 ||zarad.net^
 ||zaradaportfel-ai.net^
+||zazhum.com^
 ||zdzhk.com^
 ||zefrdata.com^
 ||zeniocloud.com^
