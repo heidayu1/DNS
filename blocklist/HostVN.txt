@@ -4,11 +4,11 @@
 ! Version: 1.0.0.0
 ! Homepage: https://github.com/heidayu1/DNS
 ! License: GPLv3
-! Last modified: 2026-12-31T17:39:58.516Z
+! Last modified: 2027-01-01T17:40:15.641Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
-! Rules count: 6124
+! Rules count: 6132
 !
 ||supportmetrics.apple.com^
 ||adservice.google.ca^
@@ -1201,7 +1201,6 @@
 ||atrack.avplayer.com^
 ||p.imgur.com^
 ||t.imgur.com^
-||demdex.net^
 ||d41.co^
 ||6sc.co^
 ||prdredir.com^
@@ -1341,8 +1340,6 @@
 ||abtasty.com^
 ||hubvisor.io^
 ||edge.adobedc.net^
-||omtrdc.net^
-||2o7.net^
 ||ccpa.psg.nexstardigital.net^
 ||segment.psg.nexstardigital.net^
 ||growthrx.in^
@@ -1608,7 +1605,18 @@
 ||bento.agoda.com^
 ||partners.agoda.com^
 ||adangle.online^
+||collector-px12xk43jk.px-cloud.net^
+||collector-px8fcgygk4.px-cloud.net^
+||collector-pxdojv695v.px-cloud.net^
+||collector-pxebumdlwe.px-cloud.net^
+||collector-pxikkul2rm.px-cloud.net^
+||collector-pxrf8vapwa.px-cloud.net^
+||collector-pxu4k0s8nx.px-cloud.net^
 ||collector-pxdojv695v.protechts.net^
+||collector-pxebumdlwe.px-cdn.net^
+||collector-pxrf8vapwa.px-cdn.net^
+||collector-pxebumdlwe.pxchk.net^
+||collector-pxrf8vapwa.pxchk.net^
 ||gx-target-experiments-frontend-api.gx.nvidia.com^
 ||prod.otel.kaizen.nvidia.com^
 ||events.gfe.nvidia.com^
@@ -1911,7 +1919,7 @@
 ||ads.xemphimso.com^
 ||ads1.careerbuilder.vn^
 ||adv.autosurf.vn^
-||adv.baovemoitruong.org.vn^
+||adv.thuvienphapluat.vn^
 ||adx.hoanggia.net.vn^
 ||an.dongphim.net^
 ||an.xemvtv.net^
@@ -2027,6 +2035,7 @@
 ||track.saigon.pro^
 ||tracker.anime47.com^
 ||tracking.10gb.vn^
+||tracking.fado.vn^
 ||tracking.lsvn.vn^
 ||tracking.tvet-vietnam.org^
 ||tracking.vietbao.vn^
@@ -5194,7 +5203,6 @@
 ||analytics.newscred.com^
 ||analytics.pangle-ads.com^
 ||analytics.phando.com^
-||analytics.pixels.ai^
 ||analytics.plex.tv^
 ||analytics.scalemonk.com^
 ||analytics.sejda.com^
